@@ -2,14 +2,14 @@
 @import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=DM+Sans:wght@400;500;700&family=Lora:wght@400;500&family=Marcellus&display=swap");
 
 :root {
-  --olive: #41391b;
-  --cream: #ffffc8;
-  --lime: #dfffb0;
-  --sage: #b3e394;
-  --green: #86ad6e;
-  --brown: #5a3a25;
-  --ink: #2a2a2a;
-  --black: #000;
+  --white: #FFFFFF;
+  --offwhite: #FAF9F5;   /* section backgrounds */
+  --green: #0F3D2E;      /* navbar, footer, main buttons, About panel */
+  --green-dark: #0A2A20; /* hover states */
+  --gold: #C9A227;       /* accents, borders, icons, prices */
+  --gold-light: #E3C766; /* hover on gold */
+  --text: #1A1A1A;
+  --muted: #5F6B66;
 
   --font-display: "Cormorant Garamond", Georgia, serif;
   --font-logo: "Marcellus", Georgia, serif;
