@@ -2,7 +2,7 @@
 @import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=DM+Sans:wght@400;500;700&family=Lora:wght@400;500&family=Marcellus&display=swap");
 
 :root {
-  /* ===== OLD (keep: navbar, footer, buttons use these) ===== */
+  /* OLD (navbar, footer, buttons need these) */
   --olive: #41391b;
   --cream: #ffffc8;
   --lime: #dfffb0;
@@ -12,13 +12,13 @@
   --ink: #2a2a2a;
   --black: #000;
 
-  /* ===== NEW THEME (background only) ===== */
+  /* NEW THEME */
   --white: #FFFFFF;
-  --offwhite: #FAF9F5;     /* section backgrounds */
-  --forest: #0F3D2E;       /* dark green panels, About panel */
-  --green-dark: #0A2A20;   /* hover on dark green */
-  --gold: #C9A227;         /* accents, borders, icons, prices */
-  --gold-hover: #A52A2A;   /* hover on gold */
+  --offwhite: #FAF9F5;
+  --forest: #0F3D2E;
+  --green-dark: #0A2A20;
+  --gold: #C9A227;
+  --gold-hover: #A52A2A;
   --text: #1A1A1A;
   --muted: #5F6B66;
 
@@ -26,7 +26,6 @@
   --font-logo: "Marcellus", Georgia, serif;
   --font-serif: "Lora", Georgia, serif;
   --font-ui: "DM Sans", Arial, sans-serif;
-
   --radius-lg: 28px;
   --radius-pill: 999px;
   --page-pad: clamp(20px, 5vw, 72px);
