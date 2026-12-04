@@ -2,6 +2,17 @@
 @import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=DM+Sans:wght@400;500;700&family=Lora:wght@400;500&family=Marcellus&display=swap");
 
 :root {
+  /* ===== OLD (keep: navbar, footer, buttons use these) ===== */
+  --olive: #41391b;
+  --cream: #ffffc8;
+  --lime: #dfffb0;
+  --sage: #b3e394;
+  --green: #86ad6e;
+  --brown: #5a3a25;
+  --ink: #2a2a2a;
+  --black: #000;
+
+  /* ===== NEW THEME (background only) ===== */
   --white: #FFFFFF;
   --offwhite: #FAF9F5;     /* section backgrounds */
   --forest: #0F3D2E;       /* dark green panels, About panel */
