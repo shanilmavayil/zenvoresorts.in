@@ -3,11 +3,11 @@
 
 :root {
   --white: #FFFFFF;
-  --offwhite: #FAF9F5;   /* section backgrounds */
-  --green: #0F3D2E;      /* navbar, footer, main buttons, About panel */
-  --green-dark: #0A2A20; /* hover states */
-  --gold: #C9A227;       /* accents, borders, icons, prices */
-  --gold-light: #E3C766; /* hover on gold */
+  --offwhite: #FAF9F5;     /* section backgrounds */
+  --forest: #0F3D2E;       /* dark green panels, About panel */
+  --green-dark: #0A2A20;   /* hover on dark green */
+  --gold: #C9A227;         /* accents, borders, icons, prices */
+  --gold-hover: #A52A2A;   /* hover on gold */
   --text: #1A1A1A;
   --muted: #5F6B66;
 
@@ -27,7 +27,7 @@ body {
   margin: 0;
   font-family: var(--font-ui);
   color: var(--ink);
-  background: var(--cream);
+  background: var(--white);
   line-height: 1.6;
 }
 img { max-width: 100%; display: block; }
