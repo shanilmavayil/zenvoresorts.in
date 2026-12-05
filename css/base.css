@@ -120,7 +120,7 @@ a { color: inherit; }
     align-items: flex-start;
     gap: 18px;
     padding: 20px var(--page-pad) 26px;
-    background: var(--olive);
+    background: var(--forest);
     border-top: 1px solid rgba(255, 255, 255, 0.15);
   }
   .site-nav.is-open { display: flex; }
