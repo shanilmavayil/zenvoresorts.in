@@ -128,10 +128,13 @@ a { color: inherit; }
 }
 
 /* Footer */
-.site-footer {
-  background: var(--black);
-  color: #fff;
-  padding: 48px var(--page-pad) 24px;
+/* Footer background image */
+#site-footer > * {
+  position: relative;
+  background:
+    linear-gradient(rgba(8,38,27,.88), rgba(8,38,27,.88)),
+    url("../images/footer.webp") center / cover no-repeat;
+  background-color: var(--forest);   /* shows if the image is missing */
 }
 .footer-inner {
   display: grid;
