@@ -15,7 +15,7 @@
         '<a href="index.html"' + active("index.html") + '>Home</a>' +
         '<a href="resorts.html"' + active("resorts.html") + '>Resorts</a>' +
         '<a href="index.html#about">About</a>'+
-        '<a class="btn btn-green nav-cta" href="resorts.html">Explore Resorts</a>' +
+        '<a class="btn btn-gold nav-cta" href="resorts.html">Explore Resorts</a>' +
       '</nav>' +
     '</header>';
 
