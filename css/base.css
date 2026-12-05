@@ -129,11 +129,32 @@ a { color: inherit; }
 
 /* Footer */
 /* Footer background image */
+/* Footer background image */
 #site-footer > * {
   position: relative;
-  background: linear-gradient(rgba(8,38,27,.88), rgba(8,38,27,.88)), url("../images/footer.webp") center / cover no-repeat;
-  background-color: var(--forest);   /* shows if the image is missing */
+  padding-top: 56px;
+  padding-bottom: 28px;
+  background: linear-gradient(rgba(8,38,27,.85), rgba(8,38,27,.9)), url("../images/footer.webp") center / cover no-repeat;
+  background-color: var(--forest);
+  color: #fff;
 }
+
+/* make all footer text readable */
+#site-footer p,
+#site-footer li,
+#site-footer span {
+  color: rgba(255,255,255,.82);
+}
+#site-footer h3,
+#site-footer h4 {
+  color: #fff;
+}
+#site-footer a {
+  color: rgba(255,255,255,.82);
+  text-decoration: none;
+  transition: color .25s ease;
+}
+#site-footer a:hover { color: var(--gold); }
 .footer-inner {
   display: grid;
   grid-template-columns: 1.4fr 1fr 1.6fr;
