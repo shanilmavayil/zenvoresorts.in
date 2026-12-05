@@ -60,8 +60,8 @@ a { color: inherit; }
   transition: transform 0.2s ease, background-color 0.2s ease;
 }
 .btn:hover { transform: translateY(-2px); }
-.btn-green { background: var(--newgold); color: var(--forest); }
-.btn-green:hover { background: var(--gold); }
+.btn-gold { background: var(--newgold); color: var(--forest); }
+.btn-gold:hover { background: var(--gold); }
 .btn-brown { background: var(--brown); color: #fff; }
 .btn-brown:hover { background: #6e4930; }
 .btn-light { background: var(--forest); color: var(--gold); }
