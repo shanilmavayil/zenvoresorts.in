@@ -91,7 +91,7 @@
 /* About us */
 .about {
   background: var(--forest);                /* CHANGED */
-  border-top: 4px solid var(--gold);        /* NEW */
+                                            /* NEW */
   padding: clamp(44px, 7vw, 88px) var(--page-pad);
 }
 .about-inner { max-width: 820px; margin: 0 auto; font-family: var(--font-serif); color: #fff; } /* CHANGED */
