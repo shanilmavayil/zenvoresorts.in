@@ -60,12 +60,12 @@ a { color: inherit; }
   transition: transform 0.2s ease, background-color 0.2s ease;
 }
 .btn:hover { transform: translateY(-2px); }
-.btn-green { background: var(--green); color: var(--ink); }
-.btn-green:hover { background: #97c07d; }
+.btn-green { background: var(--gold); color: var(--white); }
+.btn-green:hover { background: #ffd700; }
 .btn-brown { background: var(--brown); color: #fff; }
 .btn-brown:hover { background: #6e4930; }
-.btn-light { background: #f4f1ee; color: var(--ink); }
-.btn-light:hover { background: #fff; }
+.btn-light { background: var(--forest); color: var(--gold); }
+.btn-light:hover { background:#214e34; }
 
 /* Navbar */
 .site-header {
@@ -80,7 +80,7 @@ a { color: inherit; }
   justify-content: space-between;
   gap: 24px;
   padding: 14px var(--page-pad);
-  background: var(--olive);
+  background: var( --green-dark);
   color: #fff;
 }
 .logo {
@@ -129,8 +129,8 @@ a { color: inherit; }
 
 /* Footer */
 .site-footer {
-  background: var(--olive);
-  color: #f1efdc;
+  background: var(--black);
+  color: #fff;
   padding: 48px var(--page-pad) 24px;
 }
 .footer-inner {
