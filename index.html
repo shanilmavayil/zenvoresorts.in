@@ -14,17 +14,22 @@
 
   <main>
     <!-- Hero -->
-    <section class="hero">
-      <div class="hero-inner">
-        <div class="hero-text">
-          <h1>Explore the Unseen</h1>
-          <p>We connect discerning families and friends with the <strong>Kakkadampoyil's</strong> most refined resorts — through the hard trails to the serene mountain lodges.</p>
-          <a class="btn btn-gold" href="resorts.html">View our resorts</a>
-        </div>
-        <div class="hero-media">
-          <!-- Replace with your Cloudflare image link, or set IMAGE_BASE_URL in js/config.js and use "home-hero.jpg" -->
-          <img id="hero-img" alt="Infinity pool with mountain views at a Kakkadampoyil resort" width="800" height="640" hidden>
-        </div>
+    <section class="hero-banner">
+      <div class="hero-slides" aria-hidden="true">
+        <div class="hero-slide active" style="background-image: url('images/hero-1.jpg');"></div>
+        <div class="hero-slide" style="background-image: url('images/hero-2.jpg');"></div>
+        <div class="hero-slide" style="background-image: url('images/hero-3.jpg');"></div>
+      </div>
+      <div class="hero-banner-content">
+        <p class="hero-eyebrow">ESCAPE • RELAX • RECONNECT</p>
+        <h1>Discover Your <span>Perfect</span> Stay</h1>
+        <p class="hero-sub">Experience luxury, nature and comfort at Zenvo Resorts.</p>
+        <a class="btn btn-gold" href="resorts.html">Explore Resorts &rarr;</a>
+      </div>
+      <div class="hero-dots">
+        <button class="active" aria-label="Slide 1"></button>
+        <button aria-label="Slide 2"></button>
+        <button aria-label="Slide 3"></button>
       </div>
     </section>
 
@@ -73,13 +78,23 @@
   <script src="js/config.js"></script>
   <script src="js/navbar.js"></script>
   <script>
-    /* Hero image: uses the Cloudflare link when set, otherwise the gradient stays */
+    /* Hero slideshow: auto-changes every 5s, dots are clickable */
     (function () {
-      var img = document.getElementById("hero-img");
-      var base = window.ZENVO_CONFIG.IMAGE_BASE_URL;
-      if (!base) return;
-      img.onload = function () { img.hidden = false; };
-      img.src = base + "home-hero.jpg";
+      var slides = document.querySelectorAll(".hero-slide");
+      var dots = document.querySelectorAll(".hero-dots button");
+      var current = 0, timer;
+      function show(i) {
+        slides[current].classList.remove("active");
+        dots[current].classList.remove("active");
+        current = (i + slides.length) % slides.length;
+        slides[current].classList.add("active");
+        dots[current].classList.add("active");
+      }
+      function start() { timer = setInterval(function () { show(current + 1); }, 5000); }
+      dots.forEach(function (d, i) {
+        d.addEventListener("click", function () { clearInterval(timer); show(i); start(); });
+      });
+      start();
     })();
   </script>
 </body>
