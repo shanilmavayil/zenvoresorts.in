@@ -3,7 +3,7 @@
 
 :root {
   /* OLD (navbar, footer, buttons need these) */
-  --newgold: #c6a15b;
+  --new-gold: #c6a15b;
   --cream: #ffffc8;
   --lime: #dfffb0;
   --sage: #b3e394;
@@ -60,7 +60,7 @@ a { color: inherit; }
   transition: transform 0.2s ease, background-color 0.2s ease;
 }
 .btn:hover { transform: translateY(-2px); }
-.btn-gold { background: var(--newgold); color: var(--forest); }
+.btn-gold { background: var(--new-gold); color: var(--forest); }
 .btn-gold:hover { background: var(--gold); }
 .btn-brown { background: var(--brown); color: #fff; }
 .btn-brown:hover { background: #6e4930; }
