@@ -3,10 +3,11 @@
 /* Hero banner */
 .hero-banner {
   position: relative;
-  min-height: clamp(460px, 62vh, 600px);
+  min-height: clamp(640px, 88vh, 800px);
+  box-sizing: border-box;
   display: flex;
   align-items: center;
-  padding: 0 var(--page-pad);
+  padding: 130px var(--page-pad) 90px; /* top space clears the fixed navbar */
   background-color: var(--forest); /* shows if images are missing */
   overflow: hidden;
 }
