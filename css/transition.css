@@ -1,0 +1,49 @@
+/* ===== Premium page transitions ===== */
+
+/* 1) Modern browsers (Chrome, Edge, Safari 18+): native cross-page transitions */
+@view-transition { navigation: auto; }
+
+/* keep the navbar fixed in place so only the page content animates */
+#site-header > * { view-transition-name: site-header; }
+
+::view-transition-group(root) { animation-duration: 0.6s; }
+
+::view-transition-old(root) {
+  animation: vt-out 0.35s cubic-bezier(0.4, 0, 1, 1) both;
+}
+::view-transition-new(root) {
+  animation: vt-in 0.6s cubic-bezier(0.22, 1, 0.36, 1) 0.1s both;
+}
+::view-transition-group(site-header) { animation-duration: 0s; }
+
+@keyframes vt-out {
+  to { opacity: 0; transform: translateY(-8px) scale(0.995); }
+}
+@keyframes vt-in {
+  from { opacity: 0; transform: translateY(18px) scale(0.995); }
+  to   { opacity: 1; transform: none; }
+}
+
+/* 2) Fallback for browsers without View Transitions (e.g. Firefox) */
+html.no-vt main,
+html.no-vt #site-footer {
+  animation: page-in 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+html.no-vt.page-leaving main,
+html.no-vt.page-leaving #site-footer {
+  opacity: 0;
+  transform: translateY(-8px);
+  transition: opacity 0.35s ease, transform 0.35s ease;
+}
+@keyframes page-in {
+  from { opacity: 0; transform: translateY(18px); }
+  to   { opacity: 1; transform: none; }
+}
+
+/* respect users who prefer less motion */
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) { animation: none !important; }
+  html.no-vt main, html.no-vt #site-footer { animation: none; }
+}
