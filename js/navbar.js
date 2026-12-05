@@ -27,12 +27,6 @@
           '<p>Handpicked resorts in Kakkadampoyil.</p>' +
         '</div>' +
         '<div class="footer-links">' +
-          '<h3>Explore</h3>' +
-          '<a href="index.html">Home</a>' +
-          '<a href="resorts.html">Resorts</a>' +
-          '<a href="index.html#about">About</a>' +
-        '</div>' +
-        '<div class="footer-links">' +
           '<h3>Contact us</h3>' +
           '<a href="tel:' + C.PHONE_LINK + '">Phone: ' + C.PHONE_DISPLAY + '</a>' +
           '<a href="mailto:' + C.EMAIL + '">Email: ' + C.EMAIL + '</a>' +
