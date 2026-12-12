@@ -16,7 +16,12 @@
   var emptyEl = document.getElementById("no-results");
   var moreEl = document.getElementById("load-more");
 
+  var toggleEl = document.getElementById("filters-toggle");
+  var filtersEl = document.getElementById("filters");
+  var tabs = document.querySelectorAll(".place-tab");
+
   var visible = PAGE_SIZE;
+  var activePlace = "kakkadampoyil"; // current place tab
 
   function esc(s) {
     return String(s).replace(/[&<>"']/g, function (c) {
@@ -51,6 +56,9 @@
     var guests = guestEl.value === "" ? null : Number(guestEl.value);
 
     var found = list.filter(function (r) {
+      // Each resort has an optional "place" in resorts-data.js ("kakkadampoyil" or "wayanad").
+      // Resorts without one count as Kakkadampoyil, so your existing data needs no changes.
+      if ((r.place ? String(r.place).toLowerCase() : "kakkadampoyil") !== activePlace) return false;
       if (r.price < min || r.price > max) return false;
       if (guests !== null && r.guests && (guests < r.guests[0] || guests > r.guests[1])) return false;
       return true;
@@ -72,18 +80,30 @@
 
   function filtersChanged() { visible = PAGE_SIZE; render(); }
 
-  // Filters update live when a dropdown changes
-  [priceEl, guestEl].forEach(function (el) { el.addEventListener("change", filtersChanged); });
-  sortEl.addEventListener("change", filtersChanged);
+  // Dropdowns do nothing on their own: filters apply only when "Apply Filters" is clicked
+  applyEl.addEventListener("click", function () {
+    filtersChanged();
+    var calm = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    grid.scrollIntoView({ behavior: calm ? "auto" : "smooth", block: "start" });
+  });
 
-  // "Apply Filters" button: apply, then scroll down to the results
-  if (applyEl) {
-    applyEl.addEventListener("click", function () {
+  // Place tabs
+  tabs.forEach(function (tab) {
+    tab.addEventListener("click", function () {
+      tabs.forEach(function (t) { t.classList.remove("is-active"); t.setAttribute("aria-selected", "false"); });
+      tab.classList.add("is-active");
+      tab.setAttribute("aria-selected", "true");
+      activePlace = tab.getAttribute("data-place");
       filtersChanged();
-      var calm = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-      grid.scrollIntoView({ behavior: calm ? "auto" : "smooth", block: "start" });
     });
-  }
+  });
+
+  // Minimize / expand the filter card (selected filters stay applied)
+  toggleEl.addEventListener("click", function () {
+    var collapsed = filtersEl.classList.toggle("is-collapsed");
+    toggleEl.setAttribute("aria-expanded", String(!collapsed));
+    toggleEl.setAttribute("aria-label", collapsed ? "Show filters" : "Minimize filters");
+  });
 
   resetEl.addEventListener("click", function () {
     priceEl.value = ""; guestEl.value = ""; sortEl.value = "default";
