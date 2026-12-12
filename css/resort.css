@@ -4,7 +4,7 @@
   --rd-ink:#1b1f1c; --rd-muted:#6a726c; --rd-card:#fffefc; --rd-ph:#e3e9e2;
   --rd-header:84px;            /* height of your top navbar: the booking card sticks below it */
   --rd-serif:'Newsreader',Georgia,serif; --rd-sans:'Outfit',system-ui,sans-serif;
-  position:relative;background:var(--rd-bg);color:var(--rd-ink);font-family:var(--rd-sans);font-weight:400;font-size:15px;line-height:1.6;overflow:hidden
+ position:relative;padding-top:var(--rd-header);background:var(--rd-bg)color:var(--rd-ink);font-family:var(--rd-sans);font-weight:400;font-size:15px;line-height:1.6;overflow-x:clip
 }
 .rd *{box-sizing:border-box}
 .rd h1,.rd h2{font-family:var(--rd-serif);font-weight:500;color:var(--rd-green);margin:0;line-height:1.15}
@@ -75,8 +75,9 @@
 
 /* mobile: name and intro, photo, booking card, then details */
 @media(max-width:900px){
+  .rd{--rd-header:72px}
   .rd-leaf{display:none}
-  .rd-page{display:flex;flex-direction:column;padding:0 0 70px;gap:0}
+  .rd-page{display:flex;flex-direction:column;align-items:stretch;padding:0 0 70px;gap:0}
   .rd-left{display:contents}
   .rd-intro{padding:28px 5% 24px;margin:0}
   .rd-intro h1{font-size:2.3rem}
