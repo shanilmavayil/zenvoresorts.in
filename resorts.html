@@ -16,54 +16,93 @@
   <div id="site-header"></div>
 
   <main class="resorts-page">
-    <h1>Resorts</h1>
 
-    <form class="filters" id="filters" aria-label="Filter resorts" onsubmit="return false">
-      <div class="filters-title">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18l-7 8.5V20l-4-2v-5.5z"/></svg>
-        Filters
-      </div>
-      <div class="pill-select"><select id="price-range" aria-label="Price">
-        <option value="">Price</option>
-        <option value="5000-10000">5000 to 10000</option>
-        <option value="10000-15000">10000 to 15000</option>
-        <option value="15000-20000">15000 to 20000</option>
-        <option value="20000-25000">20000 to 25000</option>
-        <option value="25000-30000">25000 to 30000</option>
-        <option value="30000-35000">30000 to 35000</option>
-        <option value="35000-40000">35000 to 40000</option>
-      </select></div>
-      <div class="pill-select"><select id="guest-count" aria-label="Number of guests">
-        <option value="">Guests</option>
-        <option value="4">4 guests</option>
-        <option value="5">5 guests</option>
-        <option value="6">6 guests</option>
-        <option value="7">7 guests</option>
-        <option value="8">8 guests</option>
-        <option value="9">9 guests</option>
-        <option value="10">10 guests</option>
-        <option value="11">11 guests</option>
-        <option value="12">12 guests</option>
-        <option value="13">13 guests</option>
-        <option value="14">14 guests</option>
-        <option value="15">15 guests</option>
-        <option value="16">16 guests</option>
-        <option value="17">17 guests</option>
-        <option value="18">18 guests</option>
-        <option value="19">19 guests</option>
-        <option value="20">20 guests</option>
-      </select></div>
-      <div class="pill-select"><select id="sort-by" aria-label="Sort by">
-        <option value="default">Sort By</option>
-        <option value="low">Price: low to high</option>
-        <option value="high">Price: high to low</option>
-      </select></div>
-      <button type="button" id="reset-filters" class="filter-reset">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>
-        Clear All
-      </button>
-    </form>
-    <p class="result-count" id="result-count" aria-live="polite"></p>
+    <section class="resorts-hero">
+      <!-- faint decorative leaves (remove these two lines if you don't want them) -->
+      <svg class="palm palm-tl" viewBox="0 0 200 200" aria-hidden="true"><path d="M10 0C60 30 110 70 130 130C90 100 50 60 10 0Z"/><path d="M0 30C40 50 80 90 95 150C60 120 25 85 0 30Z"/><path d="M40 0C90 10 140 40 170 90C120 75 75 45 40 0Z"/></svg>
+      <svg class="palm palm-br" viewBox="0 0 200 200" aria-hidden="true"><path d="M10 0C60 30 110 70 130 130C90 100 50 60 10 0Z"/><path d="M0 30C40 50 80 90 95 150C60 120 25 85 0 30Z"/><path d="M40 0C90 10 140 40 170 90C120 75 75 45 40 0Z"/></svg>
+
+      <p class="eyebrow">Explore our stays</p>
+      <h1>Resorts</h1>
+
+      <form class="filters" id="filters" aria-label="Filter resorts" onsubmit="return false">
+        <div class="filters-head">
+          <div class="filters-title">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v3L14 14v6l-4-2v-4L3 7z"/></svg>
+            Filters
+          </div>
+          <button type="button" id="reset-filters" class="filter-reset">
+            Clear All
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg>
+          </button>
+        </div>
+
+        <div class="filters-row">
+          <div class="filter-col">
+            <label class="filter-label" for="price-range">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.3"/></svg>
+              Price
+            </label>
+            <div class="pill-select"><select id="price-range">
+              <option value="">Any Price</option>
+              <option value="5000-10000">5000 to 10000</option>
+              <option value="10000-15000">10000 to 15000</option>
+              <option value="15000-20000">15000 to 20000</option>
+              <option value="20000-25000">20000 to 25000</option>
+              <option value="25000-30000">25000 to 30000</option>
+              <option value="30000-35000">30000 to 35000</option>
+              <option value="35000-40000">35000 to 40000</option>
+            </select></div>
+          </div>
+
+          <div class="filter-col">
+            <label class="filter-label" for="guest-count">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 3-6 6.5-6s6.5 2.4 6.5 6"/><circle cx="17" cy="9" r="2.6"/><path d="M17 14c2.8 0 4.5 1.9 4.5 4.5"/></svg>
+              Guests
+            </label>
+            <div class="pill-select"><select id="guest-count">
+              <option value="">Any Guests</option>
+              <option value="4">4 guests</option>
+              <option value="5">5 guests</option>
+              <option value="6">6 guests</option>
+              <option value="7">7 guests</option>
+              <option value="8">8 guests</option>
+              <option value="9">9 guests</option>
+              <option value="10">10 guests</option>
+              <option value="11">11 guests</option>
+              <option value="12">12 guests</option>
+              <option value="13">13 guests</option>
+              <option value="14">14 guests</option>
+              <option value="15">15 guests</option>
+              <option value="16">16 guests</option>
+              <option value="17">17 guests</option>
+              <option value="18">18 guests</option>
+              <option value="19">19 guests</option>
+              <option value="20">20 guests</option>
+            </select></div>
+          </div>
+
+          <div class="filter-col">
+            <label class="filter-label" for="sort-by">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 20V4M3 8l4-4 4 4"/><path d="M17 4v16M13 16l4 4 4-4"/></svg>
+              Sort By
+            </label>
+            <div class="pill-select"><select id="sort-by">
+              <option value="default">Recommended</option>
+              <option value="low">Price: low to high</option>
+              <option value="high">Price: high to low</option>
+            </select></div>
+          </div>
+        </div>
+
+        <button type="button" id="apply-filters" class="filter-apply">
+          Apply Filters
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg>
+        </button>
+      </form>
+
+      <p class="result-count" id="result-count" aria-live="polite"></p>
+    </section>
 
     <div class="resort-grid" id="resort-grid"></div>
     <p class="no-results" id="no-results" hidden>No resorts match these filters. Try changing them.</p>
