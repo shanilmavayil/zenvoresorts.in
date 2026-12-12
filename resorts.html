@@ -18,21 +18,39 @@
   <main class="resorts-page">
 
     <section class="resorts-hero">
+      <!-- faint decorative leaves (remove these two lines if you don't want them) -->
+      <svg class="palm palm-tl" viewBox="0 0 200 200" aria-hidden="true"><path d="M10 0C60 30 110 70 130 130C90 100 50 60 10 0Z"/><path d="M0 30C40 50 80 90 95 150C60 120 25 85 0 30Z"/><path d="M40 0C90 10 140 40 170 90C120 75 75 45 40 0Z"/></svg>
+      <svg class="palm palm-br" viewBox="0 0 200 200" aria-hidden="true"><path d="M10 0C60 30 110 70 130 130C90 100 50 60 10 0Z"/><path d="M0 30C40 50 80 90 95 150C60 120 25 85 0 30Z"/><path d="M40 0C90 10 140 40 170 90C120 75 75 45 40 0Z"/></svg>
+
       <p class="eyebrow">Explore our stays</p>
       <h1>Resorts</h1>
 
+      <!-- Place tabs: to add Wayanad later, copy the button below and change data-place + label -->
+      <div class="place-tabs" role="tablist" aria-label="Choose a place">
+        <button type="button" class="place-tab is-active" role="tab" aria-selected="true" data-place="kakkadampoyil">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg>
+          Kakkadampoyil
+        </button>
+      </div>
+
       <form class="filters" id="filters" aria-label="Filter resorts" onsubmit="return false">
+        <button type="button" id="filters-toggle" class="filters-toggle" aria-expanded="true" aria-controls="filters-body" aria-label="Minimize filters">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 15l7-7 7 7"/></svg>
+        </button>
         <div class="filters-head">
           <div class="filters-title">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v3L14 14v6l-4-2v-4L3 7z"/></svg>
             Filters
           </div>
+          <div class="filters-actions">
           <button type="button" id="reset-filters" class="filter-reset">
             Clear All
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg>
           </button>
+          </div>
         </div>
 
+        <div class="filters-body" id="filters-body"><div class="filters-body-inner">
         <div class="filters-row">
           <div class="filter-col">
             <label class="filter-label" for="price-range">
@@ -95,6 +113,7 @@
           Apply Filters
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg>
         </button>
+        </div></div>
       </form>
 
       <p class="result-count" id="result-count" aria-live="polite"></p>
