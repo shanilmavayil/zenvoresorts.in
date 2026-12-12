@@ -1,0 +1,93 @@
+/* Resort details page. All names start with "rd-" so nothing clashes with base.css */
+.rd{
+  --rd-green:#0b2b20; --rd-gold:#c9a24b; --rd-bg:#faf8f4; --rd-tint:#eef1ec; --rd-line:#e2e0d6;
+  --rd-ink:#1b1f1c; --rd-muted:#6a726c; --rd-card:#fffefc; --rd-ph:#e3e9e2;
+  --rd-header:84px;            /* height of your top navbar: the booking card sticks below it */
+  --rd-serif:'Newsreader',Georgia,serif; --rd-sans:'Outfit',system-ui,sans-serif;
+  position:relative;background:var(--rd-bg);color:var(--rd-ink);font-family:var(--rd-sans);font-weight:400;font-size:15px;line-height:1.6;overflow:hidden
+}
+.rd *{box-sizing:border-box}
+.rd h1,.rd h2{font-family:var(--rd-serif);font-weight:500;color:var(--rd-green);margin:0;line-height:1.15}
+.rd p{margin:0}
+
+/* layout */
+.rd-leaf{position:absolute;left:0;top:0;width:110px;opacity:.5;pointer-events:none;fill:#d3dccf}
+.rd-page{position:relative;max-width:1100px;margin:0 auto;padding:44px 5% 80px;display:grid;grid-template-columns:minmax(0,1fr) 390px;gap:56px;align-items:start}
+.rd-left{min-width:0}
+.rd-card{position:sticky;top:calc(var(--rd-header) + 20px);max-height:calc(100vh - var(--rd-header) - 40px);overflow:auto}
+
+/* heading above the photo */
+.rd-intro{margin-bottom:28px}
+.rd-loc{font-size:.85rem;color:var(--rd-muted);letter-spacing:.4px}
+.rd-intro h1{font-size:2.7rem}
+.rd-rule{width:44px;height:1.5px;background:var(--rd-gold);margin:12px 0 16px}
+.rd-intro p{color:var(--rd-muted);max-width:56ch}
+
+/* photo slider */
+.rd-gal{position:relative;max-width:540px}
+.rd-view{position:relative;aspect-ratio:4/5;border-radius:18px;overflow:hidden;background:var(--rd-ph)}
+.rd-track{display:flex;height:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.rd-track::-webkit-scrollbar{display:none}
+.rd-slide{flex:0 0 100%;height:100%;scroll-snap-align:center;background:var(--rd-ph)}
+.rd-slide img{width:100%;height:100%;object-fit:cover;display:block}
+.rd-count{position:absolute;top:14px;right:14px;background:var(--rd-green);color:#fff;border-radius:99px;padding:3px 12px;font-size:.78rem}
+.rd-arrow{position:absolute;top:50%;transform:translateY(-50%);width:36px;height:36px;border:0;border-radius:50%;background:#fff;color:var(--rd-green);font-size:1.3rem;line-height:1;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.15);padding:0}
+.rd-prev{left:12px}.rd-next{right:12px}
+.rd-thumbs{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-top:10px}
+.rd-thumbs button{border:0;padding:0;border-radius:8px;overflow:hidden;aspect-ratio:1/1;background:var(--rd-ph);cursor:pointer;opacity:.7;outline:1.5px solid transparent;outline-offset:2px;transition:.25s}
+.rd-thumbs button.is-on{opacity:1;outline-color:var(--rd-green)}
+.rd-thumbs img{width:100%;height:100%;object-fit:cover;display:block}
+.rd-dots{display:none}
+
+/* sections */
+.rd-sec{margin-top:48px}
+.rd-sec h2{font-size:1.6rem}
+.rd-fac{display:grid;grid-template-columns:1fr 1fr;gap:12px 20px}
+.rd-fac span::before{content:"";display:inline-block;width:5px;height:5px;border-radius:50%;background:var(--rd-gold);margin-right:10px;vertical-align:middle}
+.rd-know{background:var(--rd-card);border:1px solid var(--rd-line);border-radius:16px;padding:4px 20px}
+.rd-know div{display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-bottom:1px solid var(--rd-line)}
+.rd-know div:last-child{border-bottom:0}
+.rd-know span:last-child{color:var(--rd-muted);text-align:right}
+
+/* booking card */
+.rd-card{background:var(--rd-card);border:1px solid var(--rd-line);border-radius:20px;padding:24px}
+.rd-from{font-size:.85rem;color:var(--rd-muted)}
+.rd-price{font-family:var(--rd-serif);font-weight:500;font-size:2.2rem;color:var(--rd-gold);line-height:1.2}
+.rd-price small{font-family:var(--rd-sans);font-size:.85rem;color:var(--rd-muted)}
+.rd-rows{margin-top:10px}
+.rd-rows div{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--rd-line);color:var(--rd-muted)}
+.rd-rows span+span{color:var(--rd-ink);text-align:right}
+.rd-card form{display:grid;gap:14px;margin-top:18px}
+.rd-card label{display:block;font-size:.85rem;color:var(--rd-muted);margin-bottom:5px}
+.rd-card input{width:100%;font:inherit;font-size:.95rem;color:var(--rd-ink);background:var(--rd-tint);border:1px solid transparent;border-radius:10px;padding:11px 12px;outline:0;min-height:44px;accent-color:var(--rd-green)}
+.rd-card input:focus{border-color:var(--rd-green)}
+.rd-two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.rd-btn{width:100%;margin-top:4px;background:var(--rd-green);color:#fff;border:0;border-radius:999px;padding:14px;font:inherit;font-weight:500;cursor:pointer;transition:transform .2s}
+.rd-btn:active{transform:scale(.98)}
+.rd-err{color:#b3261e;font-size:.82rem;min-height:1.1em}
+.rd-note{text-align:center;font-size:.82rem;color:var(--rd-muted);margin-top:12px}
+
+/* resort not found */
+.rd-missing{max-width:520px;margin:0 auto;padding:90px 5%;text-align:center}
+.rd-missing[hidden]{display:none}
+.rd-missing p{color:var(--rd-muted);margin:12px 0 20px}
+.rd-missing a{color:var(--rd-green);text-decoration:underline}
+
+/* mobile: name and intro, photo, booking card, then details */
+@media(max-width:900px){
+  .rd-leaf{display:none}
+  .rd-page{display:flex;flex-direction:column;padding:0 0 70px;gap:0}
+  .rd-left{display:contents}
+  .rd-intro{padding:28px 5% 24px;margin:0}
+  .rd-intro h1{font-size:2.3rem}
+  .rd-gal{order:1;max-width:none}
+  .rd-view{border-radius:0}
+  .rd-thumbs{display:none}
+  .rd-arrow{width:32px;height:32px}
+  .rd-dots{display:flex;gap:6px;position:absolute;right:20px;bottom:14px}
+  .rd-dots i{width:6px;height:6px;border-radius:50%;background:rgba(255,255,255,.55);transition:.3s}
+  .rd-dots i.is-on{width:16px;border-radius:99px;background:#fff}
+  .rd-card{order:2;position:static;max-height:none;margin:28px 5% 0}
+  #rd-sec-fac{order:3;padding:0 5%;margin-top:44px}
+  #rd-sec-know{order:4;padding:0 5%;margin-top:44px}
+}
