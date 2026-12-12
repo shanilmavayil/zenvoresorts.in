@@ -11,6 +11,7 @@
   var guestEl = document.getElementById("guest-count");
   var sortEl = document.getElementById("sort-by");
   var resetEl = document.getElementById("reset-filters");
+  var applyEl = document.getElementById("apply-filters");
   var countEl = document.getElementById("result-count");
   var emptyEl = document.getElementById("no-results");
   var moreEl = document.getElementById("load-more");
@@ -71,8 +72,19 @@
 
   function filtersChanged() { visible = PAGE_SIZE; render(); }
 
+  // Filters update live when a dropdown changes
   [priceEl, guestEl].forEach(function (el) { el.addEventListener("change", filtersChanged); });
   sortEl.addEventListener("change", filtersChanged);
+
+  // "Apply Filters" button: apply, then scroll down to the results
+  if (applyEl) {
+    applyEl.addEventListener("click", function () {
+      filtersChanged();
+      var calm = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      grid.scrollIntoView({ behavior: calm ? "auto" : "smooth", block: "start" });
+    });
+  }
+
   resetEl.addEventListener("click", function () {
     priceEl.value = ""; guestEl.value = ""; sortEl.value = "default";
     filtersChanged();
