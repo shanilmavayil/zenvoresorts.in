@@ -3,130 +3,100 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Resorts | Zenvo Resorts</title>
-  <meta name="description" content="Browse Zenvo Resorts' handpicked stays in Kakkadampoyil.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,700&family=Outfit:wght@300&display=swap" rel="stylesheet">
+  <title>Zenvo Resorts | Explore the Unseen in Kakkadampoyil</title>
+  <meta name="description" content="Zenvo Resorts connects families and friends with Kakkadampoyil's most refined resorts, from remote villas to serene mountain lodges.">
   <link rel="stylesheet" href="css/base.css">
-  <link rel="stylesheet" href="css/resorts.css">
+  <link rel="stylesheet" href="css/home.css">
   <link rel="stylesheet" href="css/transitions.css">
 </head>
 <body>
 
   <div id="site-header"></div>
 
-  <main class="resorts-page">
-
-    <section class="resorts-hero">
-
-      <p class="eyebrow">Explore our stays</p>
-      <h1>Resorts</h1>
-
-      <!-- Place tabs: to add Wayanad later, copy the button below and change data-place + label -->
-      <div class="place-tabs" role="tablist" aria-label="Choose a place">
-        <button type="button" class="place-tab is-active" role="tab" aria-selected="true" data-place="kakkadampoyil">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg>
-          Kakkadampoyil
-        </button>
+  <main>
+    <!-- Hero -->
+    <section class="hero-banner">
+     <div class="hero-slides" aria-hidden="true">
+ <div class="hero-slide active" style="--img-desktop:url('../images/hero-1.webp'); --img-mobile:url('../images/hero-1-mobile.webp');"></div>
+<div class="hero-slide" style="--img-desktop:url('../images/hero-2.webp'); --img-mobile:url('../images/hero-2-mobile.webp');"></div>
+<div class="hero-slide" style="--img-desktop:url('../images/hero-3.webp'); --img-mobile:url('../images/hero-3-mobile.webp');"></div>
+     </div>
+      <div class="hero-banner-content">
+        <p class="hero-eyebrow">ESCAPE • RELAX • RECONNECT</p>
+        <h1>Discover Your <span>Perfect</span> Stay</h1>
+        <p class="hero-sub">Experience luxury, nature and comfort at Zenvo Resorts.</p>
+        <a class="btn btn-gold" href="resorts.html">Explore Resorts &rarr;</a>
       </div>
-
-      <form class="filters" id="filters" aria-label="Filter resorts" onsubmit="return false">
-        <button type="button" id="filters-toggle" class="filters-toggle" aria-expanded="true" aria-controls="filters-body" aria-label="Minimize filters">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 15l7-7 7 7"/></svg>
-        </button>
-        <div class="filters-head">
-          <div class="filters-title">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v3L14 14v6l-4-2v-4L3 7z"/></svg>
-            Filters
-          </div>
-          <div class="filters-actions">
-          <button type="button" id="reset-filters" class="filter-reset">
-            Clear All
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg>
-          </button>
-          </div>
-        </div>
-
-        <div class="filters-body" id="filters-body"><div class="filters-body-inner">
-        <div class="filters-row">
-          <div class="filter-col">
-            <label class="filter-label" for="price-range">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.3"/></svg>
-              Price
-            </label>
-            <div class="pill-select"><select id="price-range">
-              <option value="">Any Price</option>
-              <option value="5000-10000">5000 to 10000</option>
-              <option value="10000-15000">10000 to 15000</option>
-              <option value="15000-20000">15000 to 20000</option>
-              <option value="20000-25000">20000 to 25000</option>
-              <option value="25000-30000">25000 to 30000</option>
-              <option value="30000-35000">30000 to 35000</option>
-              <option value="35000-40000">35000 to 40000</option>
-            </select></div>
-          </div>
-
-          <div class="filter-col">
-            <label class="filter-label" for="guest-count">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 3-6 6.5-6s6.5 2.4 6.5 6"/><circle cx="17" cy="9" r="2.6"/><path d="M17 14c2.8 0 4.5 1.9 4.5 4.5"/></svg>
-              Guests
-            </label>
-            <div class="pill-select"><select id="guest-count">
-              <option value="">Any Guests</option>
-              <option value="4">4 guests</option>
-              <option value="5">5 guests</option>
-              <option value="6">6 guests</option>
-              <option value="7">7 guests</option>
-              <option value="8">8 guests</option>
-              <option value="9">9 guests</option>
-              <option value="10">10 guests</option>
-              <option value="11">11 guests</option>
-              <option value="12">12 guests</option>
-              <option value="13">13 guests</option>
-              <option value="14">14 guests</option>
-              <option value="15">15 guests</option>
-              <option value="16">16 guests</option>
-              <option value="17">17 guests</option>
-              <option value="18">18 guests</option>
-              <option value="19">19 guests</option>
-              <option value="20">20 guests</option>
-            </select></div>
-          </div>
-
-          <div class="filter-col">
-            <label class="filter-label" for="sort-by">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 20V4M3 8l4-4 4 4"/><path d="M17 4v16M13 16l4 4 4-4"/></svg>
-              Sort By
-            </label>
-            <div class="pill-select"><select id="sort-by">
-              <option value="default">Recommended</option>
-              <option value="low">Price: low to high</option>
-              <option value="high">Price: high to low</option>
-            </select></div>
-          </div>
-        </div>
-
-        <button type="button" id="apply-filters" class="filter-apply">
-          Apply Filters
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg>
-        </button>
-        </div></div>
-      </form>
-
-      <p class="result-count" id="result-count" aria-live="polite"></p>
+      <div class="hero-dots">
+        <button class="active" aria-label="Slide 1"></button>
+        <button aria-label="Slide 2"></button>
+        <button aria-label="Slide 3"></button>
+      </div>
     </section>
 
-    <div class="resort-grid" id="resort-grid"></div>
-    <p class="no-results" id="no-results" hidden>No resorts match these filters. Try changing them.</p>
-    <div class="load-more-wrap"><button type="button" id="load-more" class="load-more" hidden>Load more</button></div>
+    <!-- Why people choose us -->
+    <section class="why">
+      <h2>Why people choose us?</h2>
+      <div class="why-grid">
+        <div>
+          <div class="why-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></div>
+          <h3>Handpicked Locations</h3>
+          <p>Only resorts that meet our standards for privacy, design, and service make the list.</p>
+        </div>
+        <div>
+          <div class="why-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16 9.8"/></svg></div>
+          <h3>Verified Quality</h3>
+          <p>Every property is reviewed in person or by trusted partners before being offered.</p>
+        </div>
+        <div>
+          <div class="why-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2.5"/><path d="M4 10h16M9 3v4M15 3v4"/></svg></div>
+          <h3>Simple Booking</h3>
+          <p>Request a stay in minutes. Our team handles the rest with personal attention.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- About us -->
+    <section class="about" id="about">
+      <div class="about-inner">
+        <small>About us</small>
+        <h2>Create a memorable stay with your loved ones</h2>
+        <p>Zenvo Resorts was founded with a simple belief: the best stays are the ones that feel intentional. We carefully select resorts that offer privacy, thoughtful design, genuine hospitality and a great view of the western ghats.</p>
+        <p>Whether you're seeking a remote villa or a mountain retreat, every property in our collection has been personally reviewed by our team.</p>
+      </div>
+    </section>
+
+    <!-- Ready to escape -->
+    <section class="escape">
+      <h2>Ready To Escape?</h2>
+      <p>Browse our collection of carefully selected resorts in Kakkadampoyil and find your next stay.</p>
+      <a class="btn btn-light" href="resorts.html">Browse resorts</a>
+    </section>
   </main>
 
   <div id="site-footer"></div>
-
   <script src="js/config.js"></script>
   <script src="js/navbar.js"></script>
-  <script src="js/resorts-data.js"></script>
-  <script src="js/resorts.js"></script>
+  <script>
+    /* Hero slideshow: auto-changes every 5s, dots are clickable */
+    (function () {
+      var slides = document.querySelectorAll(".hero-slide");
+      var dots = document.querySelectorAll(".hero-dots button");
+      var current = 0, timer;
+      function show(i) {
+        slides[current].classList.remove("active");
+        dots[current].classList.remove("active");
+        current = (i + slides.length) % slides.length;
+        slides[current].classList.add("active");
+        dots[current].classList.add("active");
+      }
+      function start() { timer = setInterval(function () { show(current + 1); }, 5000); }
+      dots.forEach(function (d, i) {
+        d.addEventListener("click", function () { clearInterval(timer); show(i); start(); });
+      });
+      start();
+    })();
+  </script>
   <script src="js/transitions.js"></script>
 </body>
 </html>
