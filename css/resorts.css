@@ -74,6 +74,36 @@ body { background: var(--r-offwhite); }
   background: var(--r-gold);
 }
 
+/* ---------- Place tabs ---------- */
+.place-tabs {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin: 0 auto 22px;
+}
+.place-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 44px;
+  padding: 0 24px;
+  border: 1px solid var(--r-line);
+  border-radius: 999px;
+  background: #fff;
+  font-family: "DM Sans", Arial, sans-serif;
+  font-size: 0.98rem;
+  color: var(--r-forest);
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+.place-tab svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.place-tab:hover { border-color: var(--r-forest); }
+.place-tab:focus-visible { outline: 2px solid var(--r-gold); outline-offset: 2px; }
+.place-tab.is-active { background: var(--r-forest); border-color: var(--r-forest); color: #fff; }
+.place-tab.is-active svg { stroke: var(--r-gold); }
+
 /* ---------- Filters card ---------- */
 .filters {
   position: relative;
@@ -90,9 +120,45 @@ body { background: var(--r-offwhite); }
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 0 6px 14px;
+  padding: 0 46px 14px 6px;
   border-bottom: 1px solid var(--r-line);
 }
+.filters-actions { display: flex; align-items: center; gap: 18px; }
+
+/* Small round arrow in the top-right corner: up = minimize, down = expand */
+.filters-toggle {
+  position: absolute;
+  top: 23px;
+  right: 18px;
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  border: 1px solid var(--r-line);
+  border-radius: 50%;
+  background: #fff;
+  color: var(--r-forest);
+  cursor: pointer;
+  transition: border-color 0.2s ease, top 0.3s ease, right 0.3s ease;
+}
+.filters-toggle:hover { border-color: var(--r-forest); }
+.filters-toggle:focus-visible { outline: 2px solid var(--r-gold); outline-offset: 2px; }
+.filters-toggle svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; transition: transform 0.3s ease; }
+.filters.is-collapsed .filters-toggle svg { transform: rotate(180deg); }
+.filters.is-collapsed .filters-toggle { top: 15px; }
+
+/* Collapsible body: when minimized only the "Filters" title and the arrow remain */
+.filters { transition: padding 0.3s ease; }
+.filters-body { display: grid; grid-template-rows: 1fr; transition: grid-template-rows 0.3s ease; }
+.filters-body-inner { min-height: 0; overflow: hidden; }
+.filters.is-collapsed { padding-top: 12px; padding-bottom: 12px; }
+.filters.is-collapsed .filters-head { padding-bottom: 0; border-bottom-color: transparent; }
+.filters.is-collapsed .filter-reset { display: none; }
+.filters.is-collapsed .filters-body { grid-template-rows: 0fr; }
+.filters.is-collapsed .filters-body-inner { visibility: hidden; transition: visibility 0s 0.3s; }
+
 .filters-title {
   display: flex;
   align-items: center;
@@ -310,6 +376,7 @@ body { background: var(--r-offwhite); }
   .filter-col { padding: 0; }
   .filter-col + .filter-col { border-left: 0; border-top: 1px solid var(--r-line); padding-top: 14px; }
   .filters-title { font-size: 1.45rem; }
+  .filters-actions { gap: 10px; }
 }
 @media (max-width: 620px) {
   .resort-grid { grid-template-columns: 1fr; }
@@ -318,7 +385,7 @@ body { background: var(--r-offwhite); }
   .eyebrow { font-size: 0.72rem; letter-spacing: 0.24em; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .resort-card, .load-more, .filter-reset, .filter-apply, .filter-apply svg, .pill-select select { transition: none; }
+  .resort-card, .load-more, .filter-reset, .filter-apply, .filter-apply svg, .pill-select select, .place-tab, .filters-body, .filters, .filters-toggle svg { transition: none; }
   .resort-card:hover { transform: none; }
   .filter-apply:hover svg { transform: none; }
 }
