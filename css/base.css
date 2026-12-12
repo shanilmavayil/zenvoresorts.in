@@ -177,7 +177,6 @@ a { color: inherit; }
     padding-right: 20px;
   }
 }
-}
 
 /* Floating WhatsApp button (remove by setting SHOW_WHATSAPP_BUTTON to false in js/config.js) */
 .wa-float {
