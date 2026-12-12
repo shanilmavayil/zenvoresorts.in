@@ -161,6 +161,32 @@ a { color: inherit; }
 .footer-links h3 { margin: 0 0 6px; font-family: var(--font-logo); font-weight: 400; font-size: 1.05rem; color: #fff; }
 .footer-links a { font-size: 0.9rem; text-decoration: none; opacity: 0.9; overflow-wrap: anywhere; }
 .footer-links a:hover { opacity: 1; text-decoration: underline; }
+.footer-contact a.with-icon {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.footer-contact a.with-icon svg {
+  flex: 0 0 20px;
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: #8fd9a8;          /* soft green accent on the dark footer */
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  transition: transform 0.2s ease, stroke 0.2s ease;
+}
+
+.footer-contact a.with-icon:hover svg {
+  stroke: #fff;
+  transform: scale(1.15);
+}
+
+.footer-contact a.with-icon span {
+  overflow-wrap: anywhere;  /* stops the long email from overflowing on small screens */
+}
 .footer-copy {
   max-width: 1100px;
   margin: 36px auto 0;
