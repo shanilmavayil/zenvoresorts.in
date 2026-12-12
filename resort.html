@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Resort | Zenvo Resorts</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* ===== colours and fonts: change them here ===== */
+:root{
+  --green:#0b2b20; --gold:#c9a24b; --bg:#faf8f4; --tint:#eef1ec; --line:#e2e0d6;
+  --ink:#1b1f1c; --muted:#6a726c; --card:#fffefc; --ph:#e3e9e2; --nav:64px;
+  --serif:'Cormorant Garamond',Georgia,serif; --sans:'DM Sans',system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);background:var(--bg);color:var(--ink);font-size:15px;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.serif{font-family:var(--serif);font-weight:500}
+.muted{color:var(--muted)}
+
+/* ===== navbar (stays on top while scrolling) ===== */
+nav{position:sticky;top:0;z-index:50;height:var(--nav);background:var(--green);color:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 5%}
+.logo{font-family:var(--serif);font-size:1.45rem;letter-spacing:.5px;text-transform:uppercase}
+.links{display:flex;align-items:center;gap:22px;font-size:.85rem}
+.links .on{border-bottom:1.5px solid #fff;padding-bottom:2px}
+.pill{background:var(--gold);color:#2a2410;border-radius:999px;padding:9px 18px;font-size:.78rem;letter-spacing:.6px;text-transform:uppercase;font-weight:500}
+@media(max-width:600px){.links{gap:12px;font-size:.72rem}.logo{font-size:1.05rem}.pill{padding:7px 11px;font-size:.66rem}}
+
+/* ===== layout ===== */
+.leaf{position:absolute;left:0;top:var(--nav);width:110px;opacity:.5;pointer-events:none}
+.page{position:relative;max-width:1100px;margin:0 auto;padding:40px 5% 70px;display:grid;grid-template-columns:minmax(0,1fr) 390px;gap:56px;align-items:start}
+.left{min-width:0}
+.card{position:sticky;top:calc(var(--nav) + 20px);max-height:calc(100vh - var(--nav) - 40px);overflow:auto}
+
+/* ===== gallery ===== */
+.gal{position:relative;max-width:540px}
+.view{position:relative;aspect-ratio:4/5;border-radius:18px;overflow:hidden;background:var(--ph)}
+.track{display:flex;height:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.track::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;height:100%;scroll-snap-align:center;background:var(--ph)}
+.slide img{width:100%;height:100%;object-fit:cover;display:block}
+.count{position:absolute;top:14px;right:14px;background:var(--green);color:#fff;border-radius:99px;padding:3px 12px;font-size:.78rem}
+.arrow{position:absolute;top:50%;transform:translateY(-50%);width:36px;height:36px;border:0;border-radius:50%;background:#fff;color:var(--green);font-size:1.3rem;line-height:1;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+.arrow.prev{left:12px}.arrow.next{right:12px}
+.thumbs{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-top:10px}
+.thumbs button{border:0;padding:0;border-radius:8px;overflow:hidden;aspect-ratio:1/1;background:var(--ph);cursor:pointer;opacity:.7;outline:1.5px solid transparent;outline-offset:2px;transition:.25s}
+.thumbs button.on{opacity:1;outline-color:var(--green)}
+.thumbs img{width:100%;height:100%;object-fit:cover;display:block}
+.dots{display:none}
+
+/* ===== text sections ===== */
+.intro{margin-bottom:28px}
+.intro .loc{font-size:.85rem;color:var(--muted);letter-spacing:.4px}
+h1{font-family:var(--serif);font-weight:500;font-size:2.7rem;line-height:1.1;color:var(--green)}
+.rule{width:44px;height:1.5px;background:var(--gold);margin:12px 0 16px}
+.sec{margin-top:48px}
+h2{font-family:var(--serif);font-weight:500;font-size:1.6rem;color:var(--green);line-height:1.2}
+.fac{display:grid;grid-template-columns:1fr 1fr;gap:12px 20px}
+.fac span::before{content:"";display:inline-block;width:5px;height:5px;border-radius:50%;background:var(--gold);margin-right:10px;vertical-align:middle}
+.know{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:4px 20px}
+.know div{display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-bottom:1px solid var(--line)}
+.know div:last-child{border-bottom:0}
+.know span:last-child{color:var(--muted);text-align:right}
+
+/* ===== booking card ===== */
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px}
+.from{font-size:.85rem;color:var(--muted)}
+.price{font-family:var(--serif);font-weight:500;font-size:2.1rem;color:var(--gold);line-height:1.2}
+.price small{font-family:var(--sans);font-size:.85rem;color:var(--muted)}
+.rows{margin-top:10px}
+.rows div{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line);color:var(--muted)}
+.rows span+span{color:var(--ink)}
+form{display:grid;gap:14px;margin-top:18px}
+label{display:block;font-size:.85rem;color:var(--muted);margin-bottom:5px}
+input{width:100%;font:inherit;font-size:.95rem;color:var(--ink);background:var(--tint);border:1px solid transparent;border-radius:10px;padding:11px 12px;outline:0}
+input:focus{border-color:var(--green)}
+input[type=date]{min-height:44px;accent-color:var(--green)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.btn{width:100%;margin-top:4px;background:var(--green);color:#fff;border:0;border-radius:999px;padding:14px;font:inherit;font-weight:500;cursor:pointer;transition:transform .2s}
+.btn:active{transform:scale(.98)}
+.err{color:#b3261e;font-size:.82rem;min-height:1.1em}
+.note{text-align:center;font-size:.82rem;color:var(--muted);margin-top:12px}
+
+/* ===== footer ===== */
+footer{background:var(--green);color:#cfe0d5;text-align:center;padding:22px;font-family:var(--serif);font-size:1.2rem}
+
+/* ===== floating WhatsApp: to remove, delete this block and the <a class="wa"> in the HTML ===== */
+.wa{position:fixed;right:18px;bottom:18px;z-index:60;width:54px;height:54px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.wa svg{width:28px;height:28px;fill:#fff}
+
+/* ===== mobile layout: photo on top with the name on it, card below, then details ===== */
+@media(max-width:900px){
+  .leaf{display:none}
+  .page{display:flex;flex-direction:column;padding:0 0 60px;gap:0}
+  .left{display:contents}
+  .gal{order:1;max-width:none}
+  .view{border-radius:0}
+  .thumbs{display:none}
+  .arrow{width:32px;height:32px}
+  .dots{display:flex;gap:6px;position:absolute;right:20px;bottom:14px}
+  .dots i{width:6px;height:6px;border-radius:50%;background:rgba(255,255,255,.55);transition:.3s}
+  .dots i.on{width:16px;border-radius:99px;background:#fff}
+  .intro{padding:28px 5% 24px;margin:0}
+  .intro h1{font-size:2.3rem}
+  .card{order:2;position:static;max-height:none;margin:28px 5% 0}
+  #sFac{order:3;padding:0 5%;margin-top:44px}
+  #sKnow{order:4;padding:0 5%;margin-top:44px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<nav>
+  <a class="logo" href="index.html">Zenvo Resorts</a>
+  <div class="links"><a href="index.html">Home</a><a class="on" href="resorts.html">Resorts</a><a href="index.html#about">About</a><a class="pill" href="resorts.html">Explore Resorts</a></div>
+</nav>
+
+<main class="page">
+  <svg class="leaf" viewBox="0 0 110 130" aria-hidden="true"><path d="M0 0 C40 20 60 70 52 125 C20 95 4 55 0 20 Z" fill="#d3dccf"/><path d="M40 0 C80 10 100 40 108 70 C70 60 48 30 40 0 Z" fill="#d3dccf"/></svg>
+
+  <div class="left">
+    <div class="intro">
+      <div class="loc" id="loc"></div>
+      <h1 id="name"></h1>
+      <div class="rule"></div>
+      <p class="muted" id="intro"></p>
+    </div>
+
+    <div class="gal" id="gal">
+      <div class="view">
+        <div class="track" id="track"></div>
+        <span class="count" id="count"></span>
+        <button class="arrow prev" id="prev" aria-label="Previous photo">&#8249;</button>
+        <button class="arrow next" id="next" aria-label="Next photo">&#8250;</button>
+        <div class="dots" id="dots"></div>
+      </div>
+      <div class="thumbs" id="thumbs"></div>
+    </div>
+
+    <section class="sec" id="sFac"><h2>Facilities and services</h2><div class="rule"></div><div class="fac" id="fac"></div></section>
+    <section class="sec" id="sKnow"><h2>Good to know</h2><div class="rule"></div><div class="know" id="know"></div></section>
+  </div>
+
+  <aside class="card">
+    <div class="from">Starting from</div>
+    <div class="price"><span id="price"></span> <small>/ night</small></div>
+    <div class="rows">
+      <div><span>Location</span><span id="cLoc"></span></div>
+      <div><span>Resort name</span><span id="cName"></span></div>
+      <div><span>Capacity</span><span id="cCap"></span></div>
+    </div>
+    <form id="form" novalidate>
+      <div><label for="ph">Phone number</label><input id="ph" type="tel" inputmode="tel" placeholder="Enter phone number" autocomplete="tel"></div>
+      <div class="two">
+        <div><label for="ci">Check-in</label><input id="ci" type="date"></div>
+        <div><label for="co">Check-out</label><input id="co" type="date"></div>
+      </div>
+      <div><label for="gu">Guests</label><input id="gu" type="number" inputmode="numeric" placeholder="Enter number"></div>
+      <p class="err" id="err"></p>
+      <button class="btn" type="submit">Request booking</button>
+    </form>
+    <p class="note">Bookings and payments are confirmed personally through WhatsApp</p>
+  </aside>
+</main>
+
+<footer>Thank you</footer>
+
+<a class="wa" href="https://wa.me/919745229714" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 32 32"><path d="M16 3C9 3 3.4 8.6 3.4 15.5c0 2.3.6 4.4 1.7 6.3L3 29l7.4-2c1.8 1 3.8 1.5 5.6 1.5 7 0 12.6-5.6 12.6-12.5S23 3 16 3zm6.4 17.6c-.3.8-1.6 1.5-2.2 1.6-.6.1-1.3.1-2.1-.1-.5-.2-1.1-.4-1.9-.8-3.3-1.4-5.5-4.8-5.6-5-.2-.2-1.3-1.7-1.3-3.2 0-1.5.8-2.300 1.1-2.600.3-.3.6-.4.8-.4h.6c.2 0 .5-.1.7.5.3.6.9 2.100 1 2.300.1.2.1.4 0 .6-.1.2-.2.4-.4.6l-.5.6c-.2.2-.4.4-.2.8.2.4 1 1.600 2.100 2.600 1.400 1.200 2.600 1.600 3 1.800.4.2.6.2.8-.1.2-.3.9-1 1.100-1.400.2-.4.5-.3.8-.2.3.1 2 .9 2.300 1.100.3.2.6.3.7.4.1.2.1.8-.2 1.600z"/></svg>
+</a>
+
+<script>
+/* ===== 1. SETTINGS ===== */
+const WHATSAPP = "919745229714";                 // country code + number, no + or spaces
+const CDN = "https://YOUR-CLOUDFLARE-URL";       // your Cloudflare images link
+
+/* ===== 2. RESORT DATA: add one block per resort (id is used in resort.html?id=...) ===== */
+const RESORTS = {
+  hillview: {
+    name: "Hillview Resort", cardName: "Hill View", location: "Kakkadampoyil",
+    price: 7000, minGuests: 5, maxGuests: 15,
+    intro: "A private hillside stay with a pool, open spaces and rooms made for groups and families.",
+    facilities: ["3 AC bedrooms","Attached bathrooms","Extra beds","Private pool","Free breakfast","Kitchen","Kids' play area","Carrom board","Barbecue space","Wi-Fi"],
+    know: [["Check-in / check-out","3:00 PM / 12:00 PM"],["Extra adult","₹1,000"],["Child (6 to 12)","₹700"],["Campfire","₹500"],["Network","Vi, Jio, BSNL"]],
+    images: [1,2,3,4,5].map(i => CDN + "/hillview-" + i + ".webp")   // photos should be 4:5
+  }
+};
+
+/* ===== 3. FILL THE PAGE ===== */
+const $ = id => document.getElementById(id);
+const id = new URLSearchParams(location.search).get("id") || "hillview";
+const r = RESORTS[id] || RESORTS.hillview;
+
+document.title = r.name + " | Zenvo Resorts";
+$("name").textContent = r.name;
+$("loc").textContent = r.location;
+$("intro").textContent = r.intro;
+$("price").textContent = "₹" + r.price.toLocaleString("en-IN");
+$("cLoc").textContent = r.location;
+$("cName").textContent = r.cardName || r.name;
+$("cCap").textContent = r.minGuests + " to " + r.maxGuests + " guests";
+$("gu").placeholder = "Enter number (" + r.minGuests + " to " + r.maxGuests + ")";
+$("fac").innerHTML = r.facilities.map(f => "<span>" + f + "</span>").join("");
+$("know").innerHTML = r.know.map(k => "<div><span>" + k[0] + "</span><span>" + k[1] + "</span></div>").join("");
+
+/* ===== 4. PHOTO SLIDER (swipe, arrows, thumbnails, dots) ===== */
+const track = $("track"), n = r.images.length;
+track.innerHTML = r.images.map((src, i) =>
+  '<div class="slide"><img src="' + src + '" alt="' + r.name + ' photo ' + (i + 1) + '"' + (i ? ' loading="lazy"' : '') + ' onerror="this.remove()"></div>').join("");
+$("thumbs").innerHTML = r.images.map((src, i) =>
+  '<button type="button" aria-label="Photo ' + (i + 1) + '"><img src="' + src + '" alt="" loading="lazy" onerror="this.remove()"></button>').join("");
+$("dots").innerHTML = r.images.map(() => "<i></i>").join("");
+
+let cur = 0;
+function show(i){
+  cur = i;
+  $("count").textContent = (i + 1) + " / " + n;
+  [...$("thumbs").children].forEach((b, k) => b.classList.toggle("on", k === i));
+  [...$("dots").children].forEach((d, k) => d.classList.toggle("on", k === i));
+}
+function go(i){
+  i = (i + n) % n;
+  track.scrollTo({ left: i * track.clientWidth, behavior: "smooth" });
+}
+track.addEventListener("scroll", () => {
+  const i = Math.round(track.scrollLeft / track.clientWidth);
+  if (i !== cur) show(i);
+}, { passive: true });
+$("prev").onclick = () => go(cur - 1);
+$("next").onclick = () => go(cur + 1);
+[...$("thumbs").children].forEach((b, i) => b.onclick = () => go(i));
+show(0);
+
+/* ===== 5. DATES ===== */
+const iso = d => d.toISOString().split("T")[0];
+const today = new Date(); today.setMinutes(today.getMinutes() - today.getTimezoneOffset());
+$("ci").min = iso(today);
+$("co").min = iso(today);
+$("ci").addEventListener("change", () => {
+  if (!$("ci").value) return;
+  const next = new Date($("ci").value); next.setDate(next.getDate() + 1);
+  $("co").min = iso(next);
+  if ($("co").value && $("co").value <= $("ci").value) $("co").value = "";
+});
+const fmt = s => s.split("-").reverse().join("-");   // 2026-12-18 -> 18-12-2026
+
+/* ===== 6. REQUEST BOOKING -> WHATSAPP ===== */
+$("form").addEventListener("submit", e => {
+  e.preventDefault();
+  const phone = $("ph").value.trim(), ci = $("ci").value, co = $("co").value, g = parseInt($("gu").value, 10);
+  const err = msg => { $("err").textContent = msg; };
+  if (!/^[0-9+\s-]{10,15}$/.test(phone)) return err("Enter a valid phone number.");
+  if (!ci || !co) return err("Choose your check-in and check-out dates.");
+  if (co <= ci) return err("Check-out must be after check-in.");
+  if (!g || g < r.minGuests || g > r.maxGuests) return err("Guests must be between " + r.minGuests + " and " + r.maxGuests + ".");
+  err("");
+  const msg = [
+    "*New Booking Request*",
+    "Resort: " + r.name,
+    "Phone: " + phone,
+    "Check-in: " + fmt(ci),
+    "Check-out: " + fmt(co),
+    "Guests: " + g
+  ].join("\n");
+  window.open("https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(msg), "_blank");
+});
+</script>
+</body>
+</html>
