@@ -72,12 +72,18 @@
 
   function filtersChanged() { visible = PAGE_SIZE; render(); }
 
-  // Dropdowns do nothing on their own: filters apply only when "Apply Filters" is clicked
-  applyEl.addEventListener("click", function () {
-    filtersChanged();
-    var calm = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    grid.scrollIntoView({ behavior: calm ? "auto" : "smooth", block: "start" });
-  });
+  // Filters update live when a dropdown changes
+  [priceEl, guestEl].forEach(function (el) { el.addEventListener("change", filtersChanged); });
+  sortEl.addEventListener("change", filtersChanged);
+
+  // "Apply Filters" button: apply, then scroll down to the results
+  if (applyEl) {
+    applyEl.addEventListener("click", function () {
+      filtersChanged();
+      var calm = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      grid.scrollIntoView({ behavior: calm ? "auto" : "smooth", block: "start" });
+    });
+  }
 
   resetEl.addEventListener("click", function () {
     priceEl.value = ""; guestEl.value = ""; sortEl.value = "default";
