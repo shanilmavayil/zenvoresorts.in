@@ -32,6 +32,10 @@ var footer =
       '<div class="footer-brand">' +
         '<a class="logo" href="index.html">ZENVO RESORTS</a>' +
         '<p>Handpicked resorts in Kakkadampoyil.</p>' +
+  .footer-brand {
+  position: relative;
+  top: -8px;
+}
       '</div>' +
       '<div class="footer-links">' +
         '<h3>Explore</h3>' +
