@@ -90,22 +90,21 @@
   var today = new Date(); today.setMinutes(today.getMinutes() - today.getTimezoneOffset());
   ci.min = iso(today);
   co.min = iso(today);
-  ci.addEventListener("change", function () {
-    if (!ci.value) return;
-    var next = new Date(ci.value); next.setDate(next.getDate() + 1);
-    co.min = iso(next);
-    if (co.value && co.value <= ci.value) co.value = "";
-  });
-  var fmt = function (s) { return s.split("-").reverse().join("-"); };   // 2026-12-18 -> 18-12-2026
+ ci.addEventListener("change", function () {
+  if (!ci.value) return;
+  var next = new Date(ci.value); next.setDate(next.getDate() + 1);
+  co.min = iso(next);
+  if (!co.value || co.value <= ci.value) co.value = iso(next);
+});
 
   /* ===== Request booking -> WhatsApp ===== */
   $("rd-form").addEventListener("submit", function (e) {
     e.preventDefault();
-    var phone = $("rd-phone").value.trim();
+    var guestName = $("rd-guest-name").value.trim();
     var g = parseInt($("rd-guests").value, 10);
     var err = function (msg) { $("rd-err").textContent = msg; };
 
-    if (!/^[0-9+\s-]{10,15}$/.test(phone)) return err("Enter a valid phone number.");
+    if (guestName.length < 2) return err("Enter your name.");
     if (!ci.value || !co.value) return err("Choose your check-in and check-out dates.");
     if (co.value <= ci.value) return err("Check-out must be after check-in.");
     if (!g || g < minG || (maxG && g > maxG)) {
