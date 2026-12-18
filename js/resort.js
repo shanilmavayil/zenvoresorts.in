@@ -98,32 +98,30 @@
 });
 
   /* ===== Request booking -> WhatsApp ===== */
-   ["rd-form", "rd-guest-name", "rd-ci", "rd-co", "rd-guests", "rd-err"].forEach(function (k) {
-  if (!$(k)) console.log("MISSING id: " + k);
+ $("rd-form").addEventListener("submit", function (e) {
+  e.preventDefault();
+  var guestName = $("rd-guest-name").value.trim();
+  var g = parseInt($("rd-guests").value, 10);
+  var err = function (msg) { $("rd-err").textContent = msg; };
+
+  if (guestName.length < 2) return err("Enter your name.");
+  if (!ci.value || !co.value) return err("Choose your check-in and check-out dates.");
+  if (co.value <= ci.value) return err("Check-out must be after check-in.");
+  if (!g || g < minG || (maxG && g > maxG)) {
+    return err(maxG ? "Guests must be between " + minG + " and " + maxG + "." : "Minimum " + minG + " guests.");
+  }
+  err("");
+
+  var msg = [
+    "*New Booking Request*",
+    "Resort: " + r.name,
+    "Name: " + guestName,
+    "Check-in: " + fmt(ci.value),
+    "Check-out: " + fmt(co.value),
+    "Guests: " + g
+  ].join("\n");
+
+  var url = "https://wa.me/" + C.WHATSAPP_NUMBER + "?text=" + encodeURIComponent(msg);
+  console.log("WhatsApp URL:", url);
+  window.location.href = url;
 });
-  $("rd-form").addEventListener("submit", function (e) {
-    e.preventDefault();
-    console.log("submit fired", C.WHATSAPP_NUMBER);
-    var guestName = $("rd-guest-name").value.trim();
-    var g = parseInt($("rd-guests").value, 10);
-    var err = function (msg) { $("rd-err").textContent = msg; };
-
-    if (guestName.length < 2) return err("Enter your name.");
-    if (!ci.value || !co.value) return err("Choose your check-in and check-out dates.");
-    if (co.value <= ci.value) return err("Check-out must be after check-in.");
-    if (!g || g < minG || (maxG && g > maxG)) {
-      return err(maxG ? "Guests must be between " + minG + " and " + maxG + "." : "Minimum " + minG + " guests.");
-    }
-    err("");
-
-    var msg = [
-      "*New Booking Request*",
-      "Resort: " + r.name,
-      "Name: " + guestName,
-      "Check-in: " + fmt(ci.value),
-      "Check-out: " + fmt(co.value),
-      "Guests: " + g
-    ].join("\n");
-    window.open("https://wa.me/" + C.WHATSAPP_NUMBER + "?text=" + encodeURIComponent(msg), "_blank");
-  });
-})();
