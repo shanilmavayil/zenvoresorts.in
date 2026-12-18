@@ -124,4 +124,3 @@
   var url = "https://wa.me/" + C.WHATSAPP_NUMBER + "?text=" + encodeURIComponent(msg);
   console.log("WhatsApp URL:", url);
   window.location.href = url;
-});
