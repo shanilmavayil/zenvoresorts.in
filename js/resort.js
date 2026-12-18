@@ -98,8 +98,12 @@
 });
 
   /* ===== Request booking -> WhatsApp ===== */
+   ["rd-form", "rd-guest-name", "rd-ci", "rd-co", "rd-guests", "rd-err"].forEach(function (k) {
+  if (!$(k)) console.log("MISSING id: " + k);
+});
   $("rd-form").addEventListener("submit", function (e) {
     e.preventDefault();
+    console.log("submit fired", C.WHATSAPP_NUMBER);
     var guestName = $("rd-guest-name").value.trim();
     var g = parseInt($("rd-guests").value, 10);
     var err = function (msg) { $("rd-err").textContent = msg; };
