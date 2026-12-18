@@ -115,7 +115,7 @@
     var msg = [
       "*New Booking Request*",
       "Resort: " + r.name,
-      "Phone: " + phone,
+      "Name: " + guestName,
       "Check-in: " + fmt(ci.value),
       "Check-out: " + fmt(co.value),
       "Guests: " + g
