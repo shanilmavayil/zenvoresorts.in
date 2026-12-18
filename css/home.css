@@ -102,9 +102,9 @@
 
 /* Ready to escape */
 .escape {
-  background: #fff;                /* CHANGED */
-  border-top: 4px solid #fff;        /* NEW */
-  color: #fff;
+  background:#faf8f3;                /* CHANGED */
+  border-top: 4px solid #faf8f3;        /* NEW */
+  color:#faf8f3;
   text-align: center;
   padding: clamp(48px, 8vw, 96px) var(--page-pad);
 }
