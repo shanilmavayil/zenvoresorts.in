@@ -157,6 +157,7 @@ a { color: inherit; }
   margin: 0 auto;
 }
 .footer-brand p { margin: 8px 0 0; font-size: 0.9rem; opacity: 0.85; }
+.footer-brand .logo { display: inline-block; position: relative; top: -8px; }
 .footer-links { display: flex; flex-direction: column; gap: 8px; }
 .footer-links h3 { margin: 0 0 6px; font-family: var(--font-logo); font-weight: 400; font-size: 1.05rem; color: #fff; }
 .footer-links a { font-size: 0.9rem; text-decoration: none; opacity: 0.9; overflow-wrap: anywhere; }
