@@ -305,7 +305,7 @@ body { background: var(--r-offwhite); }
 
 .card-media {
   position: relative;
-  aspect-ratio: 395 / 267;
+  aspect-ratio: 4 / 5;
   overflow: hidden;
   display: grid;
   place-items: center;
@@ -328,6 +328,7 @@ body { background: var(--r-offwhite); }
   font-size: clamp(1.2rem, 1.9vw, 1.55rem);
   line-height: 1.2;
   color: var(--r-forest);
+  font-variant-numeric: lining-nums;
 }
 .card-body p {
   margin: 0;
@@ -337,6 +338,7 @@ body { background: var(--r-offwhite); }
   line-height: 1.6;
   color: var(--r-muted);
 }
+.card-body .card-guests { margin-top: 2px; }
 .card-link {
   margin-top: auto;
   align-self: flex-start;
