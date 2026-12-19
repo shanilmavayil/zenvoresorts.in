@@ -42,7 +42,8 @@
         '<div class="card-media">' + placeholder + img + '</div>' +
         '<div class="card-body">' +
           '<h2>' + esc(r.name) + '</h2>' +
-          '<p>' + esc(r.price) + ' ' + esc(r.priceLabel) + '</p>' +
+          '<p>₹' + esc(r.price.toLocaleString("en-IN")) + ' ' + esc(r.priceLabel) + '</p>' +
+          (r.guests ? '<p class="card-guests">' + r.guests[0] + (r.guests[1] ? '-' + r.guests[1] : '') + ' guests</p>' : '') +
           '<span class="card-link">See details</span>' +
         '</div>' +
       '</a>'
