@@ -23,7 +23,7 @@ window.ZENVO_RESORTS = [
   facilities: ["2 bedroom", "Attached bathroom","Infinity pool", "Free breakfast", "Kids' play area", "Carrom board", "Mic and Sound", "Wi-Fi","View point","Child above 7 counts","Liquor not allowed"],
   know: [["Weekend price starts from ", "₹7,500"],["Check-in / check-out", "3:00 PM / 12:00 PM"], ["Extra adult", "₹1,100"], ["Network", "Vi, Jio, BSNL"],["Offroad trekking", "Extra payable"]] },
    /*Resort-4 --> CND04-DOUBLE ROOM COTTAGE */
-{ id: "cnd-04", name: "(CND)04-DOUBLE ROOM COTTAGE", price: 11,700, priceLabel: "starting price", guests: [4,8],
+{ id: "cnd-04", name: "(CND)04-DOUBLE ROOM COTTAGE", price: 11700, priceLabel: "starting price", guests: [4,8],
   images: ["cnd04-1.webp", "cnd04-2.webp", "cnd04-3.webp", "cnd04-4.webp", "cnd04-5.webp"],
   intro: "Double room cottage with attached washroom and balcony",
   facilities: ["1 AC bedroom", "Attached bathroom","Infinity pool", "Free breakfast", "Kids' play area", "Carrom board", "Mic and Sound", "Wi-Fi","View point","Child above 7 counts","Liquor not allowed","View point"],
