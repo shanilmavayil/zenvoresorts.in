@@ -29,19 +29,19 @@ window.ZENVO_RESORTS = [
   facilities: ["1 AC bedroom", "Attached bathroom","Infinity pool", "Free breakfast", "Kids' play area", "Carrom board", "Mic and Sound", "Wi-Fi","View point","Child above 7 counts","Liquor not allowed","View point"],
   know: [["Weekend price starts from ", "₹12,200"],["Check-in / check-out", "3:00 PM / 12:00 PM"], ["Extra adult", "₹1,100"], ["Network", "Vi, Jio, BSNL"],["Offroad trekking", "Extra payable"]] },
 /*Resort-5 --> CND05-DOUBLE TREE COTTAGE */
-{ id: "cnd-05", name: "(CND)05-DOUBLE TREE COTTAGE", price: 5,900, priceLabel: "starting price", guests: [2,4],
+{ id: "cnd-05", name: "(CND)05-DOUBLE TREE COTTAGE", price: 5900, priceLabel: "starting price", guests: [2,4],
   images: ["cnd05-1.webp", "cnd05-2.webp", "cnd05-3.webp", "cnd05-4.webp", "cnd05-5.webp"],
   intro: "Double room tree cottage with attached washroom and balcony",
   facilities: ["2 bedroom", "Attached bathroom","Infinity pool", "Free breakfast", "Kids' play area", "Carrom board", "Mic and Sound", "Wi-Fi","View point","Child above 7 counts","Liquor not allowed","View point"],
   know: [["Weekend price starts from ", "₹6,400"],["Check-in / check-out", "3:00 PM / 12:00 PM"], ["Extra adult", "₹1,100"], ["Network", "Vi, Jio, BSNL"],["Offroad trekking", "Extra payable"]] },
 /*Resort-6 --> CND06-FAMILY ROOM FRAME */
-{ id: "cnd-06", name: "(CND)06-FAMILY ROOM FRAME", price: 8,900, priceLabel: "starting price", guests: [5,14],
+{ id: "cnd-06", name: "(CND)06-FAMILY ROOM FRAME", price: 8900, priceLabel: "starting price", guests: [5,14],
   images: ["cnd06-1.webp", "cnd06-2.webp", "cnd06-3.webp", "cnd06-4.webp", "cnd06-5.webp"],
   intro: "Single room family cottage with three king size bed, balcony, washroom",
   facilities: [" 1 room with 3 king size bed", "Attached bathroom","Infinity pool", "Free breakfast", "Kids' play area", "Carrom board", "Mic and Sound", "Wi-Fi","View point","Child above 7 counts","Liquor not allowed","View point"],
   know: [["Weekend price starts from ", "₹9,400"],["Check-in / check-out", "3:00 PM / 12:00 PM"], ["Extra adult", "₹1,100"], ["Network", "Vi, Jio, BSNL"],["Offroad trekking", "Extra payable"]] },
 /*Resort-7 --> CND07-SINGLE COTTAGE*/
-{ id: "cnd-07", name: "(CND)07-SINGLE COTTAGE", price: 6,500, priceLabel: "starting price", guests: [2,4],
+{ id: "cnd-07", name: "(CND)07-SINGLE COTTAGE", price: 6500, priceLabel: "starting price", guests: [2,4],
   images: ["cnd07-1.webp", "cnd07-2.webp", "cnd07-3.webp", "cnd07-4.webp", "cnd07-5.webp"],
   intro: "Single room cottage with balcony washroom and living room",
   facilities: ["1 bedroom", "Attached bathroom","Infinity pool", "Free breakfast", "Kids' play area", "Carrom board", "Mic and Sound", "Wi-Fi","View point","Child above 7 counts","Liquor not allowed","View point"],
