@@ -48,7 +48,7 @@ window.ZENVO_RESORTS = [
   know: [["Weekend price starts from ", "₹6,800"],["Check-in / check-out", "3:00 PM / 12:00 PM"], ["Extra adult", "₹1,100"], ["Network", "Vi, Jio, BSNL"],["Offroad trekking", "Extra payable"]] },
 /*SAMPLE RESORT*/
 { id: "GRANDVILA", name: "GRANDVILLA2", price: 6500, priceLabel: "starting price", guests: [2,4],
-  images: ["hero-1-mobile.webp", "hero-2-mobile.webp", "hero-3-mobile.webp"],
+  images: ["sample/hero-1-mobile.webp", "sample/hero-2-mobile.webp", "sample/hero-3-mobile.webp"],
   intro: "FAMILY ROOM WITH WASHROOM BALCONY",
   facilities: ["1 bedroom", "Attached bathroom","Infinity pool", "Free breakfast", "Kids' play area", "Carrom board", "Mic and Sound", "Wi-Fi","View point","Child above 7 counts","Liquor not allowed","View point"],
   know: [["Weekend price starts from ", "₹6,800"],["Check-in / check-out", "3:00 PM / 12:00 PM"], ["Extra adult", "₹1,100"], ["Network", "Vi, Jio, BSNL"],["Offroad trekking", "Extra payable"]] },
