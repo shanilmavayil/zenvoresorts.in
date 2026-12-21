@@ -33,8 +33,12 @@
   $("rd-price").textContent = "\u20B9" + Number(r.price).toLocaleString("en-IN");
   $("rd-c-loc").textContent = location_;
   $("rd-c-name").textContent = r.cardName || r.name;
-  $("rd-c-cap").textContent = maxG ? minG + " to " + maxG + " guests" : "From " + minG + " guests";
+  $("rd-c-cap").textContent = maxG ? minG + " to " + maxG + " adults" : "From " + minG + " adults";
   $("rd-guests").placeholder = maxG ? "Enter number (" + minG + " to " + maxG + ")" : "Enter number";
+
+  var kidsName = r.childAge ? "Children (" + r.childAge + ")" : "Children";
+  $("rd-kids-label").textContent = r.childAge ? "Children (" + r.childAge + " yrs)" : "Children";
+  $("rd-kids-note").textContent = r.childRate ? "\u20B9" + r.childRate + " per child" : "";
 
   if (r.facilities && r.facilities.length) {
     $("rd-fac").innerHTML = r.facilities.map(function (f) { return "<span>" + esc(f) + "</span>"; }).join("");
@@ -105,6 +109,7 @@
     e.preventDefault();
     var guestName = $("rd-guest-name").value.trim();
     var g = parseInt($("rd-guests").value, 10);
+    var kids = Math.max(0, parseInt($("rd-kids").value, 10) || 0);
     var err = function (msg) { $("rd-err").textContent = msg; };
 
     if (guestName.length < 2) return err("Enter your name.");
@@ -121,7 +126,8 @@
       "Name: " + guestName,
       "Check-in: " + fmt(ci.value),
       "Check-out: " + fmt(co.value),
-      "Guests: " + g
+      "Adults: " + g,
+      kidsName + ": " + kids
     ].join("\n");
 
     var url = "https://wa.me/" + C.WHATSAPP_NUMBER + "?text=" + encodeURIComponent(msg);
