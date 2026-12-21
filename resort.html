@@ -60,9 +60,16 @@
     <div><label for="rd-ci">Check-in</label><input id="rd-ci" type="date"></div>
     <div><label for="rd-co">Check-out</label><input id="rd-co" type="date"></div>
   </div>
-  <div>
-    <label for="rd-guests">Guests</label>
-    <input id="rd-guests" type="number" inputmode="numeric" placeholder="Enter number">
+  <div class="rd-two">
+    <div>
+      <label for="rd-guests">Adults (13+)</label>
+      <input id="rd-guests" type="number" inputmode="numeric" min="1">
+    </div>
+    <div>
+      <label for="rd-kids" id="rd-kids-label">Children</label>
+      <input id="rd-kids" type="number" inputmode="numeric" min="0" placeholder="0">
+      <small id="rd-kids-note"></small>
+    </div>
   </div>
   <p class="rd-err" id="rd-err" aria-live="polite"></p>
   <button class="rd-btn" type="submit">Request booking</button>
