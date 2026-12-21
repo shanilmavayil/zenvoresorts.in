@@ -52,4 +52,10 @@ window.ZENVO_RESORTS = [
   intro: "FAMILY ROOM WITH WASHROOM BALCONY",
   facilities: ["1 bedroom", "Attached bathroom","Infinity pool", "Free breakfast", "Kids' play area", "Carrom board", "Mic and Sound", "Wi-Fi","View point","Child above 7 counts","Liquor not allowed","View point"],
   know: [["Weekend price starts from ", "₹6,800"],["Check-in / check-out", "3:00 PM / 12:00 PM"], ["Extra adult", "₹1,100"], ["Network", "Vi, Jio, BSNL"],["Offroad trekking", "Extra payable"]] },
+/*Resort-8--> NHR01-FAMILY COTTAGE*/
+{ id: "nhr-01", name: " (NHR)01-FAMILY COTTAGE", price: 12000, priceLabel: "starting price", guests: [9,15],
+  images: ["nhr01-1.webp", "nhr01-2.webp", "nhr01-3.webp", "nhr01-4.webp", "nhr01-5.webp"],
+  intro: "3 room cottage with balcony washroom and living room",
+  facilities: ["3 Ac Bedrooms", "Attached bathroom","Infinity pool", "Free breakfast", "Kids' play area", "Carrom board", "Mic and Sound", "Wi-Fi","View point","Kitchen facility","Liquor not allowed","BBQ Space"],
+  know: [["Weekend price starts from ", "₹14000"],["Check-in / check-out", "3:00 PM / 12:00 PM"], ["Extra adult", "₹1,000"], ["Network", "Vi, Jio, BSNL"],["Child (6 to 12)", "₹700"],["Campfire"," ₹500"].[" Bluetooth Speaker Time","9:30 PM"]] },
 ];
