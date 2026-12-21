@@ -4,7 +4,7 @@
   --rd-ink:#1b1f1c; --rd-muted:#6a726c; --rd-card:#fffefc; --rd-ph:#e3e9e2;
   --rd-header:84px;            /* height of your top navbar: the booking card sticks below it */
   --rd-serif:'Newsreader',Georgia,serif; --rd-sans:'Outfit',system-ui,sans-serif;
- position:relative;padding-top:var(--rd-header);background:var(--rd-bg)color:var(--rd-ink);font-family:var(--rd-sans);font-weight:400;font-size:15px;line-height:1.6;overflow-x:clip
+ position:relative;padding-top:var(--rd-header);background:var(--rd-bg);color:var(--rd-ink);font-family:var(--rd-sans);font-weight:400;font-size:15px;line-height:1.6;overflow-x:clip
 }
 .rd *{box-sizing:border-box}
 .rd h1,.rd h2{font-family:var(--rd-serif);font-weight:500;color:var(--rd-green);margin:0;line-height:1.15}
@@ -62,6 +62,7 @@
 .rd-card input{width:100%;font:inherit;font-size:.95rem;color:var(--rd-ink);background:var(--rd-tint);border:1px solid transparent;border-radius:10px;padding:11px 12px;outline:0;min-height:44px;accent-color:var(--rd-green)}
 .rd-card input:focus{border-color:var(--rd-green)}
 .rd-two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.rd-card small{display:block;font-size:.78rem;color:var(--rd-muted);margin-top:4px}
 .rd-btn{width:100%;margin-top:4px;background:var(--rd-green);color:#fff;border:0;border-radius:999px;padding:14px;font:inherit;font-weight:500;cursor:pointer;transition:transform .2s}
 .rd-btn:active{transform:scale(.98)}
 .rd-err{color:#b3261e;font-size:.82rem;min-height:1.1em}
