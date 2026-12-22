@@ -34,7 +34,7 @@
   $("rd-c-loc").textContent = location_;
   $("rd-c-name").textContent = r.cardName || r.name;
   $("rd-c-cap").textContent = maxG ? minG + " to " + maxG + " adults" : "From " + minG + " adults";
-  $("rd-guests").placeholder = maxG ? "Enter number (" + minG + " to " + maxG + ")" : "Enter number";
+  $("rd-guests").placeholder = maxG ? "Enter No. (" + minG + " to " + maxG + ")" : "Enter number";
 
   var kidsName = r.childAge ? "Children (" + r.childAge + ")" : "Children";
   $("rd-kids-label").textContent = r.childAge ? "Children (" + r.childAge + " yrs)" : "Children";
