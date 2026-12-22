@@ -56,14 +56,14 @@ window.ZENVO_RESORTS = [
 /*Resort-8--> NHR01-FAMILY COTTAGE*/
 { id: "nhr-01", name: " (NHR)01-FAMILY COTTAGE", price: 12000, priceLabel: "starting price", guests: [9,15],
   childAge: "6–12", childRate: 700,
-  images: ["nhr01-1.webp", "nhr01-2.webp", "nhr01-3.webp", "nhr01-4.webp", "nhr01-5.webp"],
+  images: ["nhr01-1.webp", "nhr01-2.webp", "nhr01-3.webp", "nhr01-4.webp", "nhr01-5.webp", "nhr01-6.webp"],
   intro: "3 room cottage with balcony washroom and living room",
   facilities: ["3 Ac Bedrooms", "Attached bathroom","Infinity pool", "Free breakfast", "Kids' play area", "Entertainment area", "Mic and Sound", "Wi-Fi","View point","Kitchen facility","Liquor not allowed","BBQ Space"],
   know: [["Weekend price starts from ", "₹14000"],["Check-in / check-out", "3:00 PM / 12:00 PM"], ["Extra adult", "₹1,000"], ["Network", "Vi, Jio, BSNL"],["Child (6 to 12)", "₹700"],["Campfire"," ₹500"],[" Bluetooth Speaker Time","9:30 PM"]] },
 /*Resort-9--> HV01-FULL PROPERTY*/
 { id: "hv-01", name: " (HV)01-FULL PROPERTY", price: 40000, priceLabel: "starting price", guests: [40,55],
   childAge: "6–12", childRate: 600,
-  images: ["hv01-1.webp", "hv01-2.webp", "hv01-3.webp", "hv01-4.webp", "hv01-5.webp"],
+  images: ["hv01-1.webp", "hv01-2.webp", "hv01-3.webp", "hv01-4.webp", "hv01-5.webp", "hv01-6.webp", "hv01-7.webp"],
   intro: "Full property for families and groups",
   facilities: ["Adult per head ₹1300","Bedrooms with addiitional bed facility", "Attached bathroom","Infinity pool", "Free breakfast", "Kids' play area", "Entertainment area", "Mic and Sound", "Wi-Fi","View point","Kitchen facility","Liquor not allowed","BBQ Space"],
   know: [["Weekend price starts from ", "₹45000"],["Check-in / check-out", "3:00 PM / 12:00 PM"], ["Extra adult", "₹1,000"], ["Network", "Vi, Jio, BSNL"],["Child (6 to 12)", "₹600"],[" Bluetooth Speaker Time","9:30 PM"]] },
