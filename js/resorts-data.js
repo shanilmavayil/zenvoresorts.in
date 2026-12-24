@@ -80,16 +80,22 @@ window.ZENVO_RESORTS = [
   facilities: ["Full propert includes 3 different villas in one compound", "A frame(15 pax)","Family hut(6pax)","Couple hut(2)","Infinity pool", "Free breakfast", "Kids' play area", "Entertainment area", "Mic and Sound", "Wi-Fi","View point","Kitchen facility","Liquor not allowed","BBQ Space"],
   know: [["Weekend price starts from ", "Null"],["Check-in / check-out", "3:00 PM / 12:00 PM"], ["Extra adult", "₹1,200"], ["Network", "Vi, Jio, BSNL"],["Child (5 to 12)", "₹700"]] },
 /*Resort-12-->WD01-HORIZON DOME */
-{ id: "wd-01", name: " (WD)01- HORIZON DOME", price:6500, priceLabel: "starting price", guests: [6,12],
+{ id: "wd-01", name: " (WD)01- HORIZON DOME", price:6500, priceLabel: "starting price", guests: [2],
   images: ["wd02-1.webp", "wd02-2.webp", "wd02-3.webp", "wd02-4.webp", "wd02-5.webp"],
   intro: "A camping dome perfect for a stay with family ",
-  facilities: ["1 AC Bedroom ", "Attached bathroom","Infinity pool", "Free breakfast","270° panoramic views", "Entertainment area", "King-size bed", "Wi-Fi","Private outdoor deck","Liquor not allowed","BBQ Space"],
+  facilities: ["1 AC Bedroom ", "Attached bathroom","Infinity pool", "Free breakfast","270° panoramic views", "Entertainment area", "King-size bed", "Wi-Fi","Liquor not allowed","BBQ Space"],
   know: [["Weekend price starts from ", "₹7,000"],["Check-in / check-out", "3:00 PM / 12:00 PM"], ["Network", "Vi, Jio, BSNL"],["Child (5 to 12)", "Null"]] },
 /*Resort-13-->WD02-CAMPING DOME */
-{ id: "wd-02", name: " (WD)02- CAMPING DOME", price:8000, priceLabel: "starting price", guests: [2],
+{ id: "wd-02", name: " (WD)02- CAMPING DOME", price:8000, priceLabel: "starting price", guests: [6,12],
   images: ["wd01-1.webp", "wd01-2.webp", "wd01-3.webp", "wd01-4.webp", "wd01-5.webp"],
   intro: "A couple dome for perfect stay ",
-  facilities: ["AC Bedrooms ", "Attached bathroom","Infinity pool", "Free breakfast","Bunk beds", "Entertainment area", "Spacious stay for larger groups", "Wi-Fi","Private outdoor deck","Liquor not allowed","BBQ Space"],
+  facilities: ["AC Bedrooms ", "Attached bathroom","Infinity pool", "Free breakfast","Bunk beds", "Entertainment area", "Spacious stay for larger groups", "Wi-Fi","Liquor not allowed","BBQ Space"],
   know: [["Weekend price starts from ", "₹9,000"],["Check-in / check-out", "3:00 PM / 12:00 PM"],["Extra adult", "₹1,000"], ["Network", "Vi, Jio, BSNL"],["Child (5 to 12)", "Null"]] },
+/*Resort-14-->NOW01-FULL PROPERTY */
+{ id: "now-01", name: " (NOW)01-FULL PROPERTY", price:20000, priceLabel: "starting price", guests: [15,35],
+  images: ["now01-1.webp", "now01-2.webp", "now01-3.webp", "now01-4.webp", "now01-5.webp"],
+  intro: "A full property stay for family and friends ",
+  facilities: ["2 Villas","AC Bedrooms ", "Attached bathroom","Outdoor bathroom","Infinity pool", "Free breakfast","Extra beds","Kids' play area", "Entertainment area"," Party Hall with Mic and Sound","3 Open hut for relaxing ", "Spacious stay for larger groups", "Wi-Fi","Liquor not allowed","BBQ Space"],
+  know: [["Weekend price starts from ", "₹25,000"],["Check-in / check-out", "3:00 PM / 12:00 PM"],["Extra adult", "₹1,000"], ["Network", "Vi, Jio, BSNL"],["Child (5 to 12)", "Null"]] },
 
 ];
