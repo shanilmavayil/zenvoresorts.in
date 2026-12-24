@@ -1,8 +1,7 @@
 /* ===== ALL RESORTS LIVE HERE =====
    To add a resort, copy one block, change the values and add a comma between blocks.
    "images": file names on Cloudflare (base link is set in js/config.js).
-   "guests": [fewest, most] guests the resort takes.
-   NOTE: only Hill View (5 to 15) comes from your design. The other guest numbers are SAMPLES, replace them with the real ones. */
+   "guests": [fewest, most] guests the resort takes. */
 window.ZENVO_RESORTS = [
 /*Resort-1 --> CND01-POOLVILLA */
 { id: "cnd-01", name: "(CND)01-POOLVILLA", price: 18000, priceLabel: "starting price", guests: [6, 12],
