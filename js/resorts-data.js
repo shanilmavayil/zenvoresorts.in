@@ -46,12 +46,6 @@ window.ZENVO_RESORTS = [
   intro: "Single room cottage with balcony washroom and living room",
   facilities: ["1 bedroom", "Attached bathroom","Infinity pool", "Free breakfast", "Kids' play area", "Entertainment area", "Mic and Sound", "Wi-Fi","View point","Child above 7 counts","Liquor not allowed","View point"],
   know: [["Weekend price starts from ", "₹6,800"],["Check-in / check-out", "3:00 PM / 12:00 PM"], ["Extra adult", "₹1,100"], ["Network", "Vi, Jio, BSNL"],["Offroad trekking", "Extra payable"]] },
-/*SAMPLE RESORT*/
-{ id: "grandvilla", name: "GRANDVILLA2", price: 6500, priceLabel: "starting price", guests: [2,4],
-  images: ["nhr01-1.webp", "nhr01-2.webp", "nhr01-3.webp", "nhr01-4.webp", "nhr01-5.webp"],
-  intro: "FAMILY ROOM WITH WASHROOM BALCONY",
-  facilities: ["1 bedroom", "Attached bathroom","Infinity pool", "Free breakfast", "Kids' play area", "Entertainment area", "Mic and Sound", "Wi-Fi","View point","Child above 7 counts","Liquor not allowed","View point"],
-  know: [["Weekend price starts from ", "₹6,800"],["Check-in / check-out", "3:00 PM / 12:00 PM"], ["Extra adult", "₹1,100"], ["Network", "Vi, Jio, BSNL"],["Offroad trekking", "Extra payable"]] },
 /*Resort-8--> NHR01-FAMILY COTTAGE*/
 { id: "nhr-01", name: " (NHR)01-FAMILY COTTAGE", price: 12000, priceLabel: "starting price", guests: [9,15],
   childAge: "6–12", childRate: 700,
@@ -114,5 +108,23 @@ window.ZENVO_RESORTS = [
   intro: "A single room perfect for a stay with family ",
   facilities: ["1 AC Bedroom ", "Attached bathroom","Infinity pool(Common)", "Free breakfast","Mini bar", "Entertainment area", "King-size bed", "Wi-Fi","Liquor not allowed","BBQ Space"],
   know: [["Weekend price starts from ", "₹6,500"],["Check-in / check-out", "2:00 PM / 11:00 PM"], ["Network", "Vi, Jio, BSNL"],["Child (5 to 12)", "Null"],["Pool Timing","8:00 am/8:00pm"]] },
+/*Resort-18-->DIMO04-LUXURY CASTLE */
+{ id: "dimo-04", name: " (DIMO)04-LUXURY CASTLE", price:6000, priceLabel: "starting price", guests: [2,4],
+  images: ["dimo04-1.webp", "dimo04-2.webp", "dimo04-3.webp", "dimo04-4.webp", "dimo04-5.webp"],
+  intro: "A single room perfect for a stay with family ",
+  facilities: ["1 AC Bedroom ", "Attached bathroom","Infinity pool(Common)", "Free breakfast","Mini bar", "Entertainment area", "King-size bed", "Wi-Fi","Liquor not allowed","BBQ Space"],
+  know: [["Weekend price starts from ", "₹6,500"],["Check-in / check-out", "2:00 PM / 11:00 PM"], ["Network", "Vi, Jio, BSNL"],["Child (5 to 12)", "Null"],["Pool Timing","8:00 am/8:00pm"]] },
+/*Resort-19-->ATB01-ROCK CASTLE */
+{ id: "atb-01", name: " (ATB)01-ROCK CASTLE", price:9000, priceLabel: "starting price", guests: [10,15],
+  images: ["atb01-1.webp", "atb01-2.webp", "atb01-3.webp", "atb01-4.webp", "atb01-5.webp"],
+  intro: "A full property banglow for family and friends ",
+  facilities: ["1 SINGLE BED 1 DOMETRY", "Attached bathroom","Common pool", "Free breakfast","Extra beds","Kids' play area", "Entertainment area"," Party Hall with Mic and Sound","Kitchen Facility (Rs-500)", "Wi-Fi","BBQ Space"],
+  know: [["Weekend price starts from ", "₹10,000"],["Check-in / check-out", "2:00 PM / 11:00 PM"],["Extra adult", "₹750"], ["Network", "Vi, Jio, BSNL"],["Child (7 to 12)", "250"]] },
+/*Resort-20-->ATB01-BANGLOW STAY */
+{ id: "atb-02", name: " (ATB)02-BANGLOW STAY", price:9000, priceLabel: "starting price", guests: [10,15],
+  images: ["atb02-1.webp", "atb02-2.webp", "atb02-3.webp", "atb02-4.webp", "atb02-5.webp"],
+  intro: "A full property banglow for family and friends ",
+  facilities: ["3 Bedrooms ", "Attached bathroom","Common pool", "Free breakfast","Extra beds","Kids' play area", "Entertainment area"," Party Hall with Mic and Sound", "Kitchen Facility (Rs-500)", "Wi-Fi","BBQ Space"],
+  know: [["Weekend price starts from ", "₹10,000"],["Check-in / check-out", "2:00 PM / 11:00 PM"],["Extra adult", "₹750"], ["Network", "Vi, Jio, BSNL"],["Child (7 to 12)", "250"]] },
 
 ];
