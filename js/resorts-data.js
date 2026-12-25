@@ -99,8 +99,20 @@ window.ZENVO_RESORTS = [
 /*Resort-15-->DIMO01-ROUND VILLA  */
 { id: "dimo-01", name: " (DIMO)01-ROUND VILLA-502", price:6500, priceLabel: "starting price", guests: [2,4],
   images: ["dimo01-1.webp", "dimo01-2.webp", "dimo01-3.webp", "dimo01-4.webp", "dimo01-5.webp"],
-  intro: "A camping dome perfect for a stay with family ",
+  intro: "A single room perfect for a stay with family ",
   facilities: ["1 AC Bedroom ", "Attached bathroom","Infinity pool(Common)", "Free breakfast","Mini bar", "Entertainment area", "King-size bed", "Wi-Fi","Liquor not allowed","BBQ Space"],
   know: [["Weekend price starts from ", "₹7,000"],["Check-in / check-out", "2:00 PM / 11:00 PM"], ["Network", "Vi, Jio, BSNL"],["Child (5 to 12)", "Null"],["Pool Timing","8:00 am/8:00pm"]] },
+/*Resort-16-->DIMO02-PREMIUM CASTLE  */
+{ id: "dimo-02", name: " (DIMO)02-PREMIUM CASTLE", price:7000, priceLabel: "starting price", guests: [2,4],
+  images: ["dimo02-1.webp", "dimo02-2.webp", "dimo02-3.webp", "dimo02-4.webp", "dimo02-5.webp"],
+  intro: "A single room perfect for a stay with family ",
+  facilities: ["1 AC Bedroom ", "Attached bathroom","Infinity pool(Common)", "Free breakfast","Mini bar", "Entertainment area", "King-size bed", "Wi-Fi","Liquor not allowed","BBQ Space"],
+  know: [["Weekend price starts from ", "₹7,500"],["Check-in / check-out", "2:00 PM / 11:00 PM"], ["Network", "Vi, Jio, BSNL"],["Child (5 to 12)", "Null"],["Pool Timing","8:00 am/8:00pm"]] },
+/*Resort-17-->DIMO03-VALLEY VILLA */
+{ id: "dimo-03", name: " (DIMO)03-VALLEY VILLA", price:6000, priceLabel: "starting price", guests: [2,4],
+  images: ["dimo03-1.webp", "dimo03-2.webp", "dimo03-3.webp", "dimo03-4.webp", "dimo03-5.webp"],
+  intro: "A single room perfect for a stay with family ",
+  facilities: ["1 AC Bedroom ", "Attached bathroom","Infinity pool(Common)", "Free breakfast","Mini bar", "Entertainment area", "King-size bed", "Wi-Fi","Liquor not allowed","BBQ Space"],
+  know: [["Weekend price starts from ", "₹6,500"],["Check-in / check-out", "2:00 PM / 11:00 PM"], ["Network", "Vi, Jio, BSNL"],["Child (5 to 12)", "Null"],["Pool Timing","8:00 am/8:00pm"]] },
 
 ];
