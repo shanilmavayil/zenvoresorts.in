@@ -67,7 +67,7 @@ window.ZENVO_RESORTS = [
   facilities: ["2 AC Bedrooms ", "Attached bathroom","Infinity pool", "Free breakfast", "Kids' play area", "Entertainment area", "Mic and Sound", "Wi-Fi","View point","Kitchen facility","Liquor not allowed","BBQ Space"],
   know: [["Weekend price starts from ", "Null"],["Check-in / check-out", "3:00 PM / 12:00 PM"], ["Extra adult", "₹1,100"], ["Network", "Vi, Jio, BSNL"],["Child (5 to 12)", "₹700"]] },
 /*Resort-11-->MSK02-FULL PROPERTY */
-{ id: "msk-02", name: " (MSK)02-FULL PROPERTY", price: 300000, priceLabel: "starting price", guests: [18,25],
+{ id: "msk-02", name: " (MSK)02-FULL PROPERTY", price: 30000, priceLabel: "starting price", guests: [18,25],
   images: ["msk02-1.webp", "msk02-2.webp", "msk02-3.webp", "msk02-4.webp", "msk02-5.webp"],
   intro: "Full property  stay for families",
   facilities: ["Full propert includes 3 different villas in one compound", "A frame(15 pax)","Family hut(6pax)","Couple hut(2)","Infinity pool", "Free breakfast", "Kids' play area", "Entertainment area", "Mic and Sound", "Wi-Fi","View point","Kitchen facility","Liquor not allowed","BBQ Space"],
