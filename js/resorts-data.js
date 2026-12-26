@@ -126,5 +126,11 @@ window.ZENVO_RESORTS = [
   intro: "A full property banglow for family and friends ",
   facilities: ["3 Bedrooms ", "Attached bathroom","Common pool", "Free breakfast","Extra beds","Kids' play area", "Entertainment area"," Party Hall with Mic and Sound", "Kitchen Facility (Rs-500)", "Wi-Fi","BBQ Space"],
   know: [["Weekend price starts from ", "₹10,000"],["Check-in / check-out", "2:00 PM / 11:00 PM"],["Extra adult", "₹750"], ["Network", "Vi, Jio, BSNL"],["Child (7 to 12)", "250"]] },
+/*Resort-21-->MTP01-FULL PROPERTY */
+{ id: "mtp-01", name: " (MTP)01-FULL PROPERTY", price:25000, priceLabel: "starting price", guests: [20,30],
+  images: ["mtp01-1.webp", "mtp01-2.webp", "mtp01-3.webp", "mtp01-4.webp", "mtp01-5.webp","mtp01-6.webp","mtp01-7.webp"],
+  intro: "A luxury full property for family and friends ",
+  facilities: ["4 Bedrooms + Dormitory", "Attached bathroom","Private infinite pool", "Free breakfast","Extra beds","Kids' play area", "Entertainment area"," Party Hall with Mic and Sound", "Kitchen Facility", "Wi-Fi","BBQ Space"],
+  know: [["Weekend price starts from ", "₹30,000"],["Check-in / check-out", "3:00 PM / 12:00 PM"],["Extra adult", "₹1000"], ["Network", "Vi, Jio, BSNL"],["Child (6 to 12)", "₹500"]] },
 
 ];
