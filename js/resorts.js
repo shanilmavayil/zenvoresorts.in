@@ -32,12 +32,11 @@
   var placeholder =
     '<svg class="ph-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><circle cx="9" cy="10.5" r="1.8"/><path d="M4 17l5-4.5 3.5 3 3-2.5L20 17"/></svg>';
 
-  function card(r) {
+    function card(r) {
     var img = "";
     if (r.images && r.images[0]) {
       var src = /^https?:\/\//.test(r.images[0]) ? r.images[0] : (C.IMAGE_BASE_URL || "") + r.images[0];
       img = '<img src="' + esc(src) + '" alt="' + esc(r.name) + '" loading="lazy" onerror="this.remove()">';
-    }
     }
     return (
       '<a class="resort-card" href="resort.html?id=' + encodeURIComponent(r.id) + '">' +
