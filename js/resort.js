@@ -134,3 +134,16 @@
     window.location.href = url;
   });
 })();
+document.querySelectorAll('input[type="date"]').forEach(input => {
+  const wrap = document.createElement('div');
+  wrap.className = 'date-wrap';
+  input.parentNode.insertBefore(wrap, input);
+  wrap.appendChild(input);
+
+  const update = () => wrap.classList.toggle('filled', !!input.value);
+  input.addEventListener('input', update);
+  input.addEventListener('change', update);
+  input.form?.addEventListener('reset', () => setTimeout(update));
+  update();
+});
+
