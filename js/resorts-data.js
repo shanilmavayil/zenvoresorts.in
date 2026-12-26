@@ -6,7 +6,7 @@ window.ZENVO_RESORTS = [
 /*Resort-1 --> CND01-POOLVILLA */
 { id: "cnd-01", name: "(CND)01-POOLVILLA", price: 18000, priceLabel: "starting price", guests: [6, 12],
   childAge: "7–12", childRate: 700,
-  images: ["cnd01-1.webp", "cnd01-2.webp", "cnd01-3.webp", "cnd01-4.webp", "cnd01-5.webp"],
+  images: ["https://pub-332153f736c148acbba2a4bfe08feff7.r2.dev/resort-images/(CND)01-POOL VILLA/cnd01-1.webp", "https://pub-332153f736c148acbba2a4bfe08feff7.r2.dev/resort-images/(CND)01-POOL VILLA/cnd01-2.webp", "https://pub-332153f736c148acbba2a4bfe08feff7.r2.dev/resort-images/(CND)01-POOL VILLA/cnd01-3.webp", "https://pub-332153f736c148acbba2a4bfe08feff7.r2.dev/resort-images/(CND)01-POOL VILLA/cnd01-4.webp", "https://pub-332153f736c148acbba2a4bfe08feff7.r2.dev/resort-images/(CND)01-POOL VILLA/cnd01-5.webp"],
   intro: "3 BHK POOL VILLA with balcony and washroom",
   facilities: ["3 AC bedrooms", "Attached bathrooms", "Extra beds", "Infinity pool", "Free breakfast", "Kitchen", "Kids' play area", "Carrom board", "Barbecue space","Liquor not allowed","Wi-Fi"],
   know: [["Weekend price starts from ", "₹19500"],["Check-in / check-out", "3:00 PM / 12:00 PM"], ["Extra adult", "₹1,100"], ["Child (7 to 12)", "₹700"], ["Campfire", "₹500"], ["Network", "Vi, Jio, BSNL"],["Offroad trekking", "Extra payable"]] },
