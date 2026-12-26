@@ -121,7 +121,7 @@
 
   /* placeholder text */
   .date-wrap::before {
-    content: "Select date";
+    content: "Date";
     position: absolute;
     left: 16px;
     top: 50%;
