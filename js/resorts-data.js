@@ -11,7 +11,7 @@ window.ZENVO_RESORTS = [
   facilities: ["3 AC bedrooms", "Attached bathrooms", "Extra beds", "Infinity pool", "Free breakfast", "Kitchen", "Kids' play area", "Carrom board", "Barbecue space","Liquor not allowed","Wi-Fi"],
   know: [["Weekend price starts from ", "₹19500"],["Check-in / check-out", "3:00 PM / 12:00 PM"], ["Extra adult", "₹1,100"], ["Child (7 to 12)", "₹700"], ["Campfire", "₹500"], ["Network", "Vi, Jio, BSNL"],["Offroad trekking", "Extra payable"]] },
 /*Resort-2 --> CND02-TREE COTTAGE */
-{ id: "cnd-02", name: "(CND)02-TREE COTTAGE", price: 6400, priceLabel: "starting price", guests: [2,4],
+{ id: "cnd-02", folder: "cnd02-tree-cottage",name: "(CND)02-TREE COTTAGE", price: 6400, priceLabel: "starting price", guests: [2,4],
   images: ["cnd02-1.webp", "cnd02-2.webp", "cnd02-3.webp", "cnd02-4.webp", "cnd02-5.webp"],
   intro: "Single Room tree cottage with balcony and  hill view",
   facilities: ["1 AC bedroom", "Attached bathroom","Infinity pool", "Free breakfast", "Kids' play area", "Entertainment area", "Mic and Sound","Liquor not allowed","Child Above 7 counts", "Wi-Fi"],
