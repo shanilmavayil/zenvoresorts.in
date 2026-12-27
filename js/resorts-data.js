@@ -118,13 +118,13 @@ window.ZENVO_RESORTS = [
 { id: "atb-01", name: " (ATB)01-ROCK CASTLE", price:9000, priceLabel: "starting price", guests: [10,15],
   images: ["atb01-1.webp", "atb01-2.webp", "atb01-3.webp", "atb01-4.webp", "atb01-5.webp"],
   intro: "A full property banglow for family and friends ",
-  facilities: ["1 SINGLE BED 1 DOMETRY", "Attached bathroom","Common pool", "Free breakfast","Extra beds","Kids' play area", "Entertainment area"," Party Hall with Mic and Sound","Kitchen Facility (Rs-500)", "Wi-Fi","BBQ Space"],
+  facilities: ["1 BEDROOM 1 DOMETRY", "Attached bathroom","Common pool", "Free breakfast","Extra beds","Kids play area", "Entertainment area"," Party Hall with Mic and Sound","Kitchen Facility (Rs-500)", "Wi-Fi","BBQ Space"],
   know: [["Weekend price starts from ", "₹10,000"],["Check-in / check-out", "2:00 PM / 11:00 PM"],["Extra adult", "₹750"], ["Network", "Vi, Jio, BSNL"],["Child (7 to 12)", "250"]] },
 /*Resort-20-->ATB01-BANGLOW STAY */
 { id: "atb-02", name: " (ATB)02-BANGLOW STAY", price:9000, priceLabel: "starting price", guests: [10,15],
   images: ["atb02-1.webp", "atb02-2.webp", "atb02-3.webp", "atb02-4.webp", "atb02-5.webp"],
   intro: "A full property banglow for family and friends ",
-  facilities: ["3 Bedrooms ", "Attached bathroom","Common pool", "Free breakfast","Extra beds","Kids' play area", "Entertainment area"," Party Hall with Mic and Sound", "Kitchen Facility (Rs-500)", "Wi-Fi","BBQ Space"],
+  facilities: ["3 Bedrooms ", "Attached bathroom","Common pool", "Free breakfast","Extra beds","Kids play area", "Entertainment area"," Party Hall with Mic and Sound", "Kitchen Facility (Rs-500)", "Wi-Fi","BBQ Space"],
   know: [["Weekend price starts from ", "₹10,000"],["Check-in / check-out", "2:00 PM / 11:00 PM"],["Extra adult", "₹750"], ["Network", "Vi, Jio, BSNL"],["Child (7 to 12)", "250"]] },
 /*Resort-21-->MTP01-FULL PROPERTY */
 { id: "mtp-01", name: " (MTP)01-FULL PROPERTY", price:25000, priceLabel: "starting price", guests: [20,30],
@@ -132,5 +132,11 @@ window.ZENVO_RESORTS = [
   intro: "A luxury full property for family and friends ",
   facilities: ["4 Bedrooms + Dormitory", "Attached bathroom","Private infinite pool", "Free breakfast","Extra beds","Kids' play area", "Entertainment area"," Party Hall with Mic and Sound", "Kitchen Facility", "Wi-Fi","BBQ Space"],
   know: [["Weekend price starts from ", "₹30,000"],["Check-in / check-out", "3:00 PM / 12:00 PM"],["Extra adult", "₹1000"], ["Network", "Vi, Jio, BSNL"],["Child (6 to 12)", "₹500"]] },
-
+/*Resort-22-->DUR01-TREE SPACE 
+{ id: "dur-01", name: " (DUR)01-TREE SPACE ", price:22000, priceLabel: "starting price", guests: [15,15],
+  images: ["dur01-1.webp", "dur01-2.webp", "dur01-3.webp", "dur01-4.webp", "dur01-5.webp","dur01-6.webp","dur01-7.webp"],
+  intro: "A premium resort with private infinity pool",
+  facilities: ["2 Bedrooms + 2 Dormitory", "Attached bathroom","Private infinite pool", "Complimentary breakfast","king size bed","Kids play area", "Entertainment area"," Party Hall with Mic and Sound", "Kitchen Facility", "Wi-Fi","BBQ Space"],
+  know: [["Weekend price starts from ", "₹30,000"],["Check-in / check-out", "3:00 PM / 12:00 PM"],["Extra adult", "₹1000"], ["Network", "Vi, Jio, BSNL"],["Child (6 to 12)", "₹500"]] },
+*/
 ];
