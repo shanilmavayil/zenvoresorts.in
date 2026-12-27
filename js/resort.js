@@ -50,7 +50,7 @@
 
   /* ===== photo slider (swipe, arrows, thumbnails, dots) ===== */
   var base = C.IMAGE_BASE_URL || "";
-  var imgs = (r.images || []).map(function (f) { return base + f; });
+  var imgs = (r.images || []).map(function (f) { return /^https?:\/\//.test(f) ? f : base + (r.folder ? r.folder + "/" : "") + f; });
   var n = imgs.length;
   var track = $("rd-track"), thumbs = $("rd-thumbs"), dots = $("rd-dots");
 
