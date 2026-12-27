@@ -35,7 +35,7 @@
     function card(r) {
     var img = "";
     if (r.images && r.images[0]) {
-      var src = /^https?:\/\//.test(r.images[0]) ? r.images[0] : (C.IMAGE_BASE_URL || "") + r.images[0];
+      var src = /^https?:\/\//.test(r.images[0]) ? r.images[0] : (C.IMAGE_BASE_URL || "") + (r.folder ? r.folder + "/" : "") + r.images[0];
       img = '<img src="' + esc(src) + '" alt="' + esc(r.name) + '" loading="lazy" onerror="this.remove()">';
     }
     return (
