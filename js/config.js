@@ -10,7 +10,7 @@ window.ZENVO_CONFIG = {
 
   // Cloudflare base link for images. Example: "https://images.yourdomain.com/"
   // Image names in the code are added after this link.
-  IMAGE_BASE_URL: "",
+  IMAGE_BASE_URL: "https://media.zenvoresorts.in/resortdata/",
 
   // Floating WhatsApp button: set to false to remove it from every page
   SHOW_WHATSAPP_BUTTON: true
