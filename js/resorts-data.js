@@ -97,19 +97,19 @@ window.ZENVO_RESORTS = [
   facilities: ["1 AC Bedroom ", "Attached bathroom","Infinity pool(Common)", "Free breakfast","Mini bar", "Entertainment area", "King-size bed", "Wi-Fi","Liquor not allowed","BBQ Space"],
   know: [["Weekend price starts from ", "₹7,000"],["Check-in / check-out", "2:00 PM / 11:00 PM"], ["Network", "Vi, Jio, BSNL"],["Child (5 to 12)", "Null"],["Pool Timing","8:00 am/8:00pm"]] },
 /*Resort-16-->DIMO02-PREMIUM CASTLE  */
-{ id: "dimo-02", folder: "", name: " (DIMO)02-PREMIUM CASTLE", price:7000, priceLabel: "starting price", guests: [2,4],
+{ id: "dimo-02", folder: "dimo02-premium-castle", name: " (DIMO)02-PREMIUM CASTLE", price:7000, priceLabel: "starting price", guests: [2,4],
   images: ["dimo02-1.webp", "dimo02-2.webp", "dimo02-3.webp", "dimo02-4.webp", "dimo02-5.webp"],
   intro: "A single room perfect for a stay with family ",
   facilities: ["1 AC Bedroom ", "Attached bathroom","Infinity pool(Common)", "Free breakfast","Mini bar", "Entertainment area", "King-size bed", "Wi-Fi","Liquor not allowed","BBQ Space"],
   know: [["Weekend price starts from ", "₹7,500"],["Check-in / check-out", "2:00 PM / 11:00 PM"], ["Network", "Vi, Jio, BSNL"],["Child (5 to 12)", "Null"],["Pool Timing","8:00 am/8:00pm"]] },
 /*Resort-17-->DIMO03-VALLEY VILLA */
-{ id: "dimo-03", folder: "", name: " (DIMO)03-VALLEY VILLA", price:6000, priceLabel: "starting price", guests: [2,4],
+{ id: "dimo-03", folder: "dimo03-valley-villa", name: " (DIMO)03-VALLEY VILLA", price:6000, priceLabel: "starting price", guests: [2,4],
   images: ["dimo03-1.webp", "dimo03-2.webp", "dimo03-3.webp", "dimo03-4.webp", "dimo03-5.webp"],
   intro: "A single room perfect for a stay with family ",
   facilities: ["1 AC Bedroom ", "Attached bathroom","Infinity pool(Common)", "Free breakfast","Mini bar", "Entertainment area", "King-size bed", "Wi-Fi","Liquor not allowed","BBQ Space"],
   know: [["Weekend price starts from ", "₹6,500"],["Check-in / check-out", "2:00 PM / 11:00 PM"], ["Network", "Vi, Jio, BSNL"],["Child (5 to 12)", "Null"],["Pool Timing","8:00 am/8:00pm"]] },
 /*Resort-18-->DIMO04-LUXURY CASTLE */
-{ id: "dimo-04", folder: "", name: " (DIMO)04-LUXURY CASTLE", price:6000, priceLabel: "starting price", guests: [2,4],
+{ id: "dimo-04", folder: "dimo04-luxury-castle", name: " (DIMO)04-LUXURY CASTLE", price:6000, priceLabel: "starting price", guests: [2,4],
   images: ["dimo04-1.webp", "dimo04-2.webp", "dimo04-3.webp", "dimo04-4.webp", "dimo04-5.webp"],
   intro: "A single room perfect for a stay with family ",
   facilities: ["1 AC Bedroom ", "Attached bathroom","Infinity pool(Common)", "Free breakfast","Mini bar", "Entertainment area", "King-size bed", "Wi-Fi","Liquor not allowed","BBQ Space"],
@@ -121,13 +121,13 @@ window.ZENVO_RESORTS = [
   facilities: ["1 BEDROOM 1 DOMETRY", "Attached bathroom","Common pool", "Free breakfast","Extra beds","Kids play area", "Entertainment area"," Party Hall with Mic and Sound","Kitchen Facility (Rs-500)", "Wi-Fi","BBQ Space"],
   know: [["Weekend price starts from ", "₹10,000"],["Check-in / check-out", "2:00 PM / 11:00 PM"],["Extra adult", "₹750"], ["Network", "Vi, Jio, BSNL"],["Child (7 to 12)", "250"]] },
 /*Resort-20-->ATB01-BANGLOW STAY */
-{ id: "atb-02", folder: "", name: " (ATB)02-BANGLOW STAY", price:9000, priceLabel: "starting price", guests: [10,15],
+{ id: "atb-02", folder: "atb02-banglow-stay", name: " (ATB)02-BANGLOW STAY", price:9000, priceLabel: "starting price", guests: [10,15],
   images: ["atb02-1.webp", "atb02-2.webp", "atb02-3.webp", "atb02-4.webp", "atb02-5.webp"],
   intro: "A full property banglow for family and friends ",
   facilities: ["3 Bedrooms ", "Attached bathroom","Common pool", "Free breakfast","Extra beds","Kids play area", "Entertainment area"," Party Hall with Mic and Sound", "Kitchen Facility (Rs-500)", "Wi-Fi","BBQ Space"],
   know: [["Weekend price starts from ", "₹10,000"],["Check-in / check-out", "2:00 PM / 11:00 PM"],["Extra adult", "₹750"], ["Network", "Vi, Jio, BSNL"],["Child (7 to 12)", "250"]] },
 /*Resort-21-->MTP01-FULL PROPERTY */
-{ id: "mtp-01", folder: "", name: " (MTP)01-FULL PROPERTY", price:25000, priceLabel: "starting price", guests: [20,30],
+{ id: "mtp-01", folder: "mtp01-full-property", name: " (MTP)01-FULL PROPERTY", price:25000, priceLabel: "starting price", guests: [20,30],
   images: ["mtp01-1.webp", "mtp01-2.webp", "mtp01-3.webp", "mtp01-4.webp", "mtp01-5.webp","mtp01-6.webp","mtp01-7.webp"],
   intro: "A luxury full property for family and friends ",
   facilities: ["4 Bedrooms + Dormitory", "Attached bathroom","Private infinite pool", "Free breakfast","Extra beds","Kids' play area", "Entertainment area"," Party Hall with Mic and Sound", "Kitchen Facility", "Wi-Fi","BBQ Space"],
