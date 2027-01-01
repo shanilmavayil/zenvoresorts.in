@@ -2,7 +2,7 @@
 (function () {
   var C = window.ZENVO_CONFIG;
 
-  var page = location.pathname.split("/").pop() || "index.html";
+  var page = (location.pathname.split("/").pop() || "index").replace(".html", "") + ".html";
   function active(file) { return page === file ? ' aria-current="page"' : ""; }
 
   var header =
