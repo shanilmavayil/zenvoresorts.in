@@ -198,10 +198,13 @@ a { color: inherit; }
 }
 @media (max-width: 760px) {
   .footer-inner {
-    grid-template-columns: 1fr;
-    gap: 28px;
+    grid-template-columns: auto 1fr;   /* Explore | Contact us */
+    gap: 28px 24px;
     padding-left: 20px;
     padding-right: 20px;
+  }
+  .footer-brand {
+    grid-column: 1 / -1;               /* brand stays full width on top */
   }
 }
 
