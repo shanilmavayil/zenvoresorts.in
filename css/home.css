@@ -31,7 +31,6 @@
   font-size: 0.8rem; letter-spacing: 0.22em;
   color: var(--gold);
 }
-.hero-eyebrow::after { content: ""; width: 60px; height: 1px; background: var(--gold); }
 .hero-banner h1 {
   margin: 0 0 20px;
   font-family: var(--font-display);
