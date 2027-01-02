@@ -31,7 +31,7 @@ var footer =
     '<div class="footer-inner">' +
       '<div class="footer-brand">' +
         '<a class="logo" href="index.html">ZENVO RESORTS</a>' +
-        '<p>Handpicked resorts in Kakkadampoyil.</p>' +
+        '<p>whether you are planning a quiet getaway or memorable retreat, zenvo resorts connects you with the best mountain stays in malabar </p>' +
  '</div>' +
       '<div class="footer-links">' +
         '<h3>Explore</h3>' +
